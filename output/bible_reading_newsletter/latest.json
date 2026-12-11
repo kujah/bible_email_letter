@@ -1,763 +1,407 @@
 {
-  "target_date": "2026-12-10",
-  "reference": "데살로니가전서 1-5장",
-  "generated_at": "2026-12-10T08:43:31Z",
+  "target_date": "2026-12-11",
+  "reference": "데살로니가후서 1-3장",
+  "generated_at": "2026-12-11T09:58:44Z",
   "chapters": [
     {
-      "book": "1th",
-      "book_name": "데살로니가전서",
-      "english_book_name": "1 Thessalonians",
+      "book": "2th",
+      "book_name": "데살로니가후서",
+      "english_book_name": "2 Thessalonians",
       "chapter_number": 1,
       "korean_verses": [
         {
           "number": 1,
-          "text": "<인사> 바울과 실루아노와 디모데는 하나님 아버지와 주 예수 그리스도 안에 있는 데살로니가인의 교회에 편지하노니 은혜와 평강이 너희에게 있을지어다"
+          "text": "<인사> 바울과 실루아노와 디모데는 하나님 우리 아버지와 주 예수 그리스도 안에 있는 데살로니가인의 교회에 편지하노니"
         },
         {
           "number": 2,
-          "text": "<데살로니가 교인들의 믿음의 본> 우리가 너희 모두로 말미암아 항상 하나님께 감사하며 기도할 때에 너희를 기억함은"
+          "text": "하나님 아버지와 주 예수 그리스도로부터 은혜와 평강이 너희에게 있을지어다"
         },
         {
           "number": 3,
-          "text": "너희의 믿음의 역사와 사랑의 수고와 우리 주 예수 그리스도에 대한 소망의 인내를 우리 하나님 아버지 앞에서 끊임없이 기억함이니"
+          "text": "<하나님의 공의로운 심판의 표> 형제들아 우리가 너희를 위하여 항상 하나님께 감사할지니 이것이 당연함은 너희의 믿음이 더욱 자라고 너희가 다 각기 서로 사랑함이 풍성함이니"
         },
         {
           "number": 4,
-          "text": "하나님의 사랑하심을 받은 형제들아 너희를 택하심을 아노라"
+          "text": "그러므로 너희가 견디고 있는 모든 박해와 환난 중에서 너희 인내와 믿음으로 말미암아 하나님의 여러 교회에서 우리가 친히 자랑하노라"
         },
         {
           "number": 5,
-          "text": "이는 우리 복음이 너희에게 말로만 이른 것이 아니라 또한 능력과 성령과 큰 확신으로 된 것임이라 우리가 너희 가운데서 너희를 위하여 어떤 사람이 된 것은 너희가 아는 바와 같으니라"
+          "text": "이는 하나님의 공의로운 심판의 표요 너희로 하여금 하나님의 나라에 합당한 자로 여김을 받게 하려 함이니 그 나라를 위하여 너희가 또한 고난을 받느니라"
         },
         {
           "number": 6,
-          "text": "또 너희는 많은 환난 가운데서 성령의 기쁨으로 말씀을 받아 우리와 주를 본받은 자가 되었으니"
+          "text": "너희로 환난을 받게 하는 자들에게는 환난으로 갚으시고"
         },
         {
           "number": 7,
-          "text": "그러므로 너희가 마게도냐와 아가야에 있는 모든 믿는 자의 본이 되었느니라"
+          "text": "환난을 받는 너희에게는 우리와 함께 안식으로 갚으시는 것이 하나님의 공의시니 주 예수께서 자기의 능력의 천사들과 함께 하늘로부터 불꽃 가운데에 나타나실 때에"
         },
         {
           "number": 8,
-          "text": "주의 말씀이 너희에게로부터 마게도냐와 아가야에만 들릴 뿐 아니라 하나님을 향하는 너희 믿음의 소문이 각처에 퍼졌으므로 우리는 아무 말도 할 것이 없노라"
+          "text": "하나님을 모르는 자들과 우리 주 예수의 복음에 복종하지 않는 자들에게 형벌을 내리시리니"
         },
         {
           "number": 9,
-          "text": "그들이 우리에 대하여 스스로 말하기를 우리가 어떻게 너희 가운데에 들어갔는지와 너희가 어떻게 우상을 버리고 하나님께로 돌아와서 살아 계시고 참되신 하나님을 섬기는지와"
+          "text": "이런 자들은 주의 얼굴과 그의 힘의 영광을 떠나 영원한 멸망의 형벌을 받으리로다"
         },
         {
           "number": 10,
-          "text": "또 죽은 자들 가운데서 다시 살리신 그의 아들이 하늘로부터 강림하실 것을 너희가 어떻게 기다리는지를 말하니 이는 장래의 노하심에서 우리를 건지시는 예수시니라"
+          "text": "그 날에 그가 강림하사 그의 성도들에게서 영광을 받으시고 모든 믿는 자들에게서 놀랍게 여김을 얻으시리니 이는 (우리의 증거가 너희에게 믿어졌음이라)"
+        },
+        {
+          "number": 11,
+          "text": "이러므로 우리도 항상 너희를 위하여 기도함은 우리 하나님이 너희를 그 부르심에 합당한 자로 여기시고 모든 선을 기뻐함과 믿음의 역사를 능력으로 이루게 하시고"
+        },
+        {
+          "number": 12,
+          "text": "우리 하나님과 주 예수 그리스도의 은혜대로 우리 주 예수의 이름이 너희 가운데서 영광을 받으시고 너희도 그 안에서 영광을 받게 하려 함이라"
         }
       ],
       "niv_verses": [
         {
           "number": 1,
-          "text": "Paul, Silas and Timothy, To the church of the Thessalonians in God the Father and the Lord Jesus Christ: Grace and peace to you."
+          "text": "Paul, Silas and Timothy, To the church of the Thessalonians in God our Father and the Lord Jesus Christ:"
         },
         {
           "number": 2,
-          "text": "We always thank God for all of you, mentioning you in our prayers."
+          "text": "Grace and peace to you from God the Father and the Lord Jesus Christ."
         },
         {
           "number": 3,
-          "text": "We continually remember before our God and Father your work produced by faith, your labor prompted by love, and your endurance inspired by hope in our Lord Jesus Christ."
+          "text": "We ought always to thank God for you, brothers, and rightly so, because your faith is growing more and more, and the love every one of you has for each other is increasing."
         },
         {
           "number": 4,
-          "text": "For we know, brothers loved by God, that he has chosen you,"
+          "text": "Therefore, among God's churches we boast about your perseverance and faith in all the persecutions and trials you are enduring."
         },
         {
           "number": 5,
-          "text": "because our gospel came to you not simply with words, but also with power, with the Holy Spirit and with deep conviction. You know how we lived among you for your sake."
+          "text": "All this is evidence that God's judgment is right, and as a result you will be counted worthy of the kingdom of God, for which you are suffering."
         },
         {
           "number": 6,
-          "text": "You became imitators of us and of the Lord; in spite of severe suffering, you welcomed the message with the joy given by the Holy Spirit."
+          "text": "God is just: He will pay back trouble to those who trouble you"
         },
         {
           "number": 7,
-          "text": "And so you became a model to all the believers in Macedonia and Achaia."
+          "text": "and give relief to you who are troubled, and to us as well. This will happen when the Lord Jesus is revealed from heaven in blazing fire with his powerful angels."
         },
         {
           "number": 8,
-          "text": "The Lord's message rang out from you not only in Macedonia and Achaia--your faith in God has become known everywhere. Therefore we do not need to say anything about it,"
+          "text": "He will punish those who do not know God and do not obey the gospel of our Lord Jesus."
         },
         {
           "number": 9,
-          "text": "for they themselves report what kind of reception you gave us. They tell how you turned to God from idols to serve the living and true God,"
+          "text": "They will be punished with everlasting destruction and shut out from the presence of the Lord and from the majesty of his power"
         },
         {
           "number": 10,
-          "text": "and to wait for his Son from heaven, whom he raised from the dead--Jesus, who rescues us from the coming wrath."
+          "text": "on the day he comes to be glorified in his holy people and to be marveled at among all those who have believed. This includes you, because you believed our testimony to you."
+        },
+        {
+          "number": 11,
+          "text": "With this in mind, we constantly pray for you, that our God may count you worthy of his calling, and that by his power he may fulfill every good purpose of yours and every act prompted by your faith."
+        },
+        {
+          "number": 12,
+          "text": "We pray this so that the name of our Lord Jesus may be glorified in you, and you in him, according to the grace of our God and the Lord Jesus Christ."
         }
       ]
     },
     {
-      "book": "1th",
-      "book_name": "데살로니가전서",
-      "english_book_name": "1 Thessalonians",
+      "book": "2th",
+      "book_name": "데살로니가후서",
+      "english_book_name": "2 Thessalonians",
       "chapter_number": 2,
       "korean_verses": [
         {
           "number": 1,
-          "text": "<데살로니가에서 벌인 바울의 사역> 형제들아 우리가 너희 가운데 들어간 것이 헛되지 않은 줄을 너희가 친히 아나니"
+          "text": "<멸망하는 자들> 형제들아 우리가 너희에게 구하는 것은 우리 주 예수 그리스도의 강림하심과 우리가 그 앞에 모임에 관하여"
         },
         {
           "number": 2,
-          "text": "너희가 아는 바와 같이 우리가 먼저 빌립보에서 고난과 능욕을 당하였으나 우리 하나님을 힘입어 많은 싸움 중에 하나님의 복음을 너희에게 전하였노라"
+          "text": "영으로나 또는 말로나 또는 우리에게서 받았다 하는 편지로나 주의 날이 이르렀다고 해서 쉽게 마음이 흔들리거나 두려워하거나 하지 말아야 한다는 것이라"
         },
         {
           "number": 3,
-          "text": "우리의 권면은 간사함이나 부정에서 난 것이 아니요 속임수로 하는 것도 아니라"
+          "text": "누가 어떻게 하여도 너희가 미혹되지 말라 먼저 배교하는 일이 있고 저 불법의 사람 곧 멸망의 아들이 나타나기 전에는 그 날이 이르지 아니하리니"
         },
         {
           "number": 4,
-          "text": "오직 하나님께 옳게 여기심을 입어 복음을 위탁 받았으니 우리가 이와 같이 말함은 사람을 기쁘게 하려 함이 아니요 오직 우리 마음을 감찰하시는 하나님을 기쁘시게 하려 함이라"
+          "text": "그는 대적하는 자라 신이라고 불리는 모든 것과 숭배함을 받는 것에 대항하여 그 위에 자기를 높이고 하나님의 성전에 앉아 자기를 하나님이라고 내세우느니라"
         },
         {
           "number": 5,
-          "text": "너희도 알거니와 우리가 아무 때에도 아첨하는 말이나 탐심의 탈을 쓰지 아니한 것을 하나님이 증언하시느니라"
+          "text": "내가 너희와 함께 있을 때에 이 일을 너희에게 말한 것을 기억하지 못하느냐"
         },
         {
           "number": 6,
-          "text": "또한 우리는 너희에게서든지 다른 이에게서든지 사람에게서는 영광을 구하지 아니하였노라"
+          "text": "너희는 지금 그로 하여금 그의 때에 나타나게 하려 하여 막는 것이 있는 것을 아나니"
         },
         {
           "number": 7,
-          "text": "우리는 그리스도의 사도로서 마땅히 권위를 주장할 수 있으나 도리어 너희 가운데서 유순한 자가 되어 유모가 자기 자녀를 기름과 같이 하였으니"
+          "text": "불법의 비밀이 이미 활동하였으나 지금은 그것을 막는 자가 있어 그 중에서 옮겨질 때까지 하리라"
         },
         {
           "number": 8,
-          "text": "우리가 이같이 너희를 사모하여 하나님의 복음뿐 아니라 우리의 목숨까지도 너희에게 주기를 기뻐함은 너희가 우리의 사랑하는 자 됨이라"
+          "text": "그 때에 불법한 자가 나타나리니 주 예수께서 그 입의 기운으로 그를 죽이시고 강림하여 나타나심으로 폐하시리라"
         },
         {
           "number": 9,
-          "text": "형제들아 우리의 수고와 애쓴 것을 너희가 기억하리니 너희 아무에게도 폐를 끼치지 아니하려고 밤낮으로 일하면서 너희에게 하나님의 복음을 전하였노라"
+          "text": "악한 자의 나타남은 사탄의 활동을 따라 모든 능력과 표적과 거짓 기적과"
         },
         {
           "number": 10,
-          "text": "우리가 너희 믿는 자들을 향하여 어떻게 거룩하고 옳고 흠 없이 행하였는지에 대하여 너희가 증인이요 하나님도 그러하시도다"
+          "text": "불의의 모든 속임으로 멸망하는 자들에게 있으리니 이는 그들이 진리의 사랑을 받지 아니하여 구원함을 받지 못함이라"
         },
         {
           "number": 11,
-          "text": "너희도 아는 바와 같이 우리가 너희 각 사람에게 아버지가 자기 자녀에게 하듯 권면하고 위로하고 경계하노니"
+          "text": "이러므로 하나님이 미혹의 역사를 그들에게 보내사 거짓 것을 믿게 하심은"
         },
         {
           "number": 12,
-          "text": "이는 너희를 부르사 자기 나라와 영광에 이르게 하시는 하나님께 합당히 행하게 하려 함이라"
+          "text": "진리를 믿지 않고 불의를 좋아하는 모든 자들로 하여금 심판을 받게 하려 하심이라"
         },
         {
           "number": 13,
-          "text": "이러므로 우리가 하나님께 끊임없이 감사함은 너희가 우리에게 들은 바 하나님의 말씀을 받을 때에 사람의 말로 받지 아니하고 하나님의 말씀으로 받음이니 진실로 그러하도다 이 말씀이 또한 너희 믿는 자 가운데에서 역사하느니라"
+          "text": "<가르침을 받은 전통을 지키라> 주께서 사랑하시는 형제들아 우리가 항상 너희에 관하여 마땅히 하나님께 감사할 것은 하나님이 처음부터 너희를 택하사 성령의 거룩하게 하심과 진리를 믿음으로 구원을 받게 하심이니"
         },
         {
           "number": 14,
-          "text": "형제들아 너희가 그리스도 예수 안에서 유대에 있는 하나님의 교회들을 본받은 자 되었으니 그들이 유대인들에게 고난을 받음과 같이 너희도 너희 동족에게서 동일한 고난을 받았느니라"
+          "text": "이를 위하여 우리의 복음으로 너희를 부르사 우리 주 예수 그리스도의 영광을 얻게 하려 하심이니라"
         },
         {
           "number": 15,
-          "text": "유대인은 주 예수와 선지자들을 죽이고 우리를 쫓아내고 하나님을 기쁘시게 하지 아니하고 모든 사람에게 대적이 되어"
+          "text": "그러므로 형제들아 굳건하게 서서 말로나 우리의 편지로 가르침을 받은 전통을 지키라"
         },
         {
           "number": 16,
-          "text": "우리가 이방인에게 말하여 구원받게 함을 그들이 금하여 자기 죄를 항상 채우매 노하심이 끝까지 그들에게 임하였느니라"
+          "text": "우리 주 예수 그리스도와 우리를 사랑하시고 영원한 위로와 좋은 소망을 은혜로 주신 하나님 우리 아버지께서"
         },
         {
           "number": 17,
-          "text": "<바울이 데살로니가에 다시 가기를 원하다> 형제들아 우리가 잠시 너희를 떠난 것은 얼굴이요 마음은 아니니 너희 얼굴 보기를 열정으로 더욱 힘썼노라"
-        },
-        {
-          "number": 18,
-          "text": "그러므로 나 바울은 한번 두번 너희에게 가고자 하였으나 사탄이 우리를 막았도다"
-        },
-        {
-          "number": 19,
-          "text": "우리의 소망이나 기쁨이나 자랑의 면류관이 무엇이냐 그가 강림하실 때 우리 주 예수 앞에 너희가 아니냐"
-        },
-        {
-          "number": 20,
-          "text": "너희는 우리의 영광이요 기쁨이니라"
+          "text": "너희 마음을 위로하시고 모든 선한 일과 말에 굳건하게 하시기를 원하노라"
         }
       ],
       "niv_verses": [
         {
           "number": 1,
-          "text": "You know, brothers, that our visit to you was not a failure."
+          "text": "Concerning the coming of our Lord Jesus Christ and our being gathered to him, we ask you, brothers,"
         },
         {
           "number": 2,
-          "text": "We had previously suffered and been insulted in Philippi, as you know, but with the help of our God we dared to tell you his gospel in spite of strong opposition."
+          "text": "not to become easily unsettled or alarmed by some prophecy, report or letter supposed to have come from us, saying that the day of the Lord has already come."
         },
         {
           "number": 3,
-          "text": "For the appeal we make does not spring from error or impure motives, nor are we trying to trick you."
+          "text": "Don't let anyone deceive you in any way, for that day will not come until the rebellion occurs and the man of lawlessness is revealed, the man doomed to destruction."
         },
         {
           "number": 4,
-          "text": "On the contrary, we speak as men approved by God to be entrusted with the gospel. We are not trying to please men but God, who tests our hearts."
+          "text": "He will oppose and will exalt himself over everything that is called God or is worshiped, so that he sets himself up in God's temple, proclaiming himself to be God."
         },
         {
           "number": 5,
-          "text": "You know we never used flattery, nor did we put on a mask to cover up greed--God is our witness."
+          "text": "Don't you remember that when I was with you I used to tell you these things?"
         },
         {
           "number": 6,
-          "text": "We were not looking for praise from men, not from you or anyone else. As apostles of Christ we could have been a burden to you,"
+          "text": "And now you know what is holding him back, so that he may be revealed at the proper time."
         },
         {
           "number": 7,
-          "text": "but we were gentle among you, like a mother caring for her little children."
+          "text": "For the secret power of lawlessness is already at work; but the one who now holds it back will continue to do so till he is taken out of the way."
         },
         {
           "number": 8,
-          "text": "We loved you so much that we were delighted to share with you not only the gospel of God but our lives as well, because you had become so dear to us."
+          "text": "And then the lawless one will be revealed, whom the Lord Jesus will overthrow with the breath of his mouth and destroy by the splendor of his coming."
         },
         {
           "number": 9,
-          "text": "Surely you remember, brothers, our toil and hardship; we worked night and day in order not to be a burden to anyone while we preached the gospel of God to you."
+          "text": "The coming of the lawless one will be in accordance with the work of Satan displayed in all kinds of counterfeit miracles, signs and wonders,"
         },
         {
           "number": 10,
-          "text": "You are witnesses, and so is God, of how holy, righteous and blameless we were among you who believed."
+          "text": "and in every sort of evil that deceives those who are perishing. They perish because they refused to love the truth and so be saved."
         },
         {
           "number": 11,
-          "text": "For you know that we dealt with each of you as a father deals with his own children,"
+          "text": "For this reason God sends them a powerful delusion so that they will believe the lie"
         },
         {
           "number": 12,
-          "text": "encouraging, comforting and urging you to live lives worthy of God, who calls you into his kingdom and glory."
+          "text": "and so that all will be condemned who have not believed the truth but have delighted in wickedness."
         },
         {
           "number": 13,
-          "text": "And we also thank God continually because, when you received the word of God, which you heard from us, you accepted it not as the word of men, but as it actually is, the word of God, which is at work in you who believe."
+          "text": "But we ought always to thank God for you, brothers loved by the Lord, because from the beginning God chose you to be saved through the sanctifying work of the Spirit and through belief in the truth."
         },
         {
           "number": 14,
-          "text": "For you, brothers, became imitators of God's churches in Judea, which are in Christ Jesus: You suffered from your own countrymen the same things those churches suffered from the Jews,"
+          "text": "He called you to this through our gospel, that you might share in the glory of our Lord Jesus Christ."
         },
         {
           "number": 15,
-          "text": "who killed the Lord Jesus and the prophets and also drove us out. They displease God and are hostile to all men"
+          "text": "So then, brothers, stand firm and hold to the teachings we passed on to you, whether by word of mouth or by letter."
         },
         {
           "number": 16,
-          "text": "in their effort to keep us from speaking to the Gentiles so that they may be saved. In this way they always heap up their sins to the limit. The wrath of God has come upon them at last."
+          "text": "May our Lord Jesus Christ himself and God our Father, who loved us and by his grace gave us eternal encouragement and good hope,"
         },
         {
           "number": 17,
-          "text": "But, brothers, when we were torn away from you for a short time (in person, not in thought), out of our intense longing we made every effort to see you."
-        },
-        {
-          "number": 18,
-          "text": "For we wanted to come to you--certainly I, Paul, did, again and again--but Satan stopped us."
-        },
-        {
-          "number": 19,
-          "text": "For what is our hope, our joy, or the crown in which we will glory in the presence of our Lord Jesus when he comes? Is it not you?"
-        },
-        {
-          "number": 20,
-          "text": "Indeed, you are our glory and joy."
+          "text": "encourage your hearts and strengthen you in every good deed and word."
         }
       ]
     },
     {
-      "book": "1th",
-      "book_name": "데살로니가전서",
-      "english_book_name": "1 Thessalonians",
+      "book": "2th",
+      "book_name": "데살로니가후서",
+      "english_book_name": "2 Thessalonians",
       "chapter_number": 3,
       "korean_verses": [
         {
           "number": 1,
-          "text": "이러므로 우리가 참다 못하여 우리만 아덴에 머물기를 좋게 생각하고"
+          "text": "<우리를 위하여 기도하라> 끝으로 형제들아 너희는 우리를 위하여 기도하기를 주의 말씀이 너희 가운데서와 같이 퍼져 나가 영광스럽게 되고"
         },
         {
           "number": 2,
-          "text": "우리 형제 곧 그리스도의 복음을 전하는 하나님의 일꾼인 디모데를 보내노니 이는 너희를 굳건하게 하고 너희 믿음에 대하여 위로함으로"
+          "text": "또한 우리를 부당하고 악한 사람들에게서 건지시옵소서 하라 믿음은 모든 사람의 것이 아니니라"
         },
         {
           "number": 3,
-          "text": "아무도 이 여러 환난 중에 흔들리지 않게 하려 함이라 우리가 이것을 위하여 세움 받은 줄을 너희가 친히 알리라"
+          "text": "주는 미쁘사 너희를 굳건하게 하시고 악한 자에게서 지키시리라"
         },
         {
           "number": 4,
-          "text": "우리가 너희와 함께 있을 때에 장차 받을 환난을 너희에게 미리 말하였는데 과연 그렇게 된 것을 너희가 아느니라"
+          "text": "너희에 대하여는 우리가 명한 것을 너희가 행하고 또 행할 줄을 우리가 주 안에서 확신하노니"
         },
         {
           "number": 5,
-          "text": "이러므로 나도 참다 못하여 너희 믿음을 알기 위하여 그를 보내었노니 이는 혹 시험하는 자가 너희를 시험하여 우리 수고를 헛되게 할까 함이니"
+          "text": "주께서 너희 마음을 인도하여 하나님의 사랑과 그리스도의 인내에 들어가게 하시기를 원하노라"
         },
         {
           "number": 6,
-          "text": "지금은 디모데가 너희에게로부터 와서 너희 믿음과 사랑의 기쁜 소식을 우리에게 전하고 또 너희가 항상 우리를 잘 생각하여 우리가 너희를 간절히 보고자 함과 같이 너희도 우리를 간절히 보고자 한다 하니"
+          "text": "<게으름을 경계하다> 형제들아 우리 주 예수 그리스도의 이름으로 너희를 명하노니 게으르게 행하고 우리에게서 받은 전통대로 행하지 아니하는 모든 형제에게서 떠나라"
         },
         {
           "number": 7,
-          "text": "이러므로 형제들아 우리가 모든 궁핍과 환난 가운데서 너희 믿음으로 말미암아 너희에게 위로를 받았노라"
+          "text": "어떻게 우리를 본받아야 할지를 너희가 스스로 아나니 우리가 너희 가운데서 무질서하게 행하지 아니하며"
         },
         {
           "number": 8,
-          "text": "그러므로 너희가 주 안에 굳게 선즉 우리가 이제는 살리라"
+          "text": "누구에게서든지 음식을 값없이 먹지 않고 오직 수고하고 애써 주야로 일함은 너희 아무에게도 폐를 끼치지 아니하려 함이니"
         },
         {
           "number": 9,
-          "text": "우리가 우리 하나님 앞에서 너희로 말미암아 모든 기쁨으로 기뻐하니 너희를 위하여 능히 어떠한 감사로 하나님께 보답할까"
+          "text": "우리에게 권리가 없는 것이 아니요 오직 스스로 너희에게 본을 보여 우리를 본받게 하려 함이니라"
         },
         {
           "number": 10,
-          "text": "주야로 심히 간구함은 너희 얼굴을 보고 너희 믿음이 부족한 것을 보충하게 하려 함이라"
+          "text": "우리가 너희와 함께 있을 때에도 너희에게 명하기를 누구든지 일하기 싫어하거든 먹지도 말게 하라 하였더니"
         },
         {
           "number": 11,
-          "text": "하나님 우리 아버지와 우리 주 예수는 우리 길을 너희에게로 갈 수 있게 하시오며"
+          "text": "우리가 들은즉 너희 가운데 게으르게 행하여 도무지 일하지 아니하고 일을 만들기만 하는 자들이 있다 하니"
         },
         {
           "number": 12,
-          "text": "또 주께서 우리가 너희를 사랑함과 같이 너희도 피차간과 모든 사람에 대한 사랑이 더욱 많아 넘치게 하사"
+          "text": "이런 자들에게 우리가 명하고 주 예수 그리스도 안에서 권하기를 조용히 일하여 자기 양식을 먹으라 하노라"
         },
         {
           "number": 13,
-          "text": "너희 마음을 굳건하게 하시고 우리 주 예수께서 그의 모든 성도와 함께 강림하실 때에 하나님 우리 아버지 앞에서 거룩함에 흠이 없게 하시기를 원하노라"
+          "text": "형제들아 너희는 선을 행하다가 낙심하지 말라"
+        },
+        {
+          "number": 14,
+          "text": "누가 이 편지에 한 우리 말을 순종하지 아니하거든 그 사람을 지목하여 사귀지 말고 그로 하여금 부끄럽게 하라"
+        },
+        {
+          "number": 15,
+          "text": "그러나 원수와 같이 생각하지 말고 형제 같이 권면하라"
+        },
+        {
+          "number": 16,
+          "text": "<축복> 평강의 주께서 친히 때마다 일마다 너희에게 평강을 주시고 주께서 너희 모든 사람과 함께 하시기를 원하노라"
+        },
+        {
+          "number": 17,
+          "text": "나 바울은 친필로 문안하노니 이는 편지마다 표시로서 이렇게 쓰노라"
+        },
+        {
+          "number": 18,
+          "text": "우리 주 예수 그리스도의 은혜가 너희 무리에게 있을지어다"
         }
       ],
       "niv_verses": [
         {
           "number": 1,
-          "text": "So when we could stand it no longer, we thought it best to be left by ourselves in Athens."
+          "text": "Finally, brothers, pray for us that the message of the Lord may spread rapidly and be honored, just as it was with you."
         },
         {
           "number": 2,
-          "text": "We sent Timothy, who is our brother and God's fellow worker in spreading the gospel of Christ, to strengthen and encourage you in your faith,"
+          "text": "And pray that we may be delivered from wicked and evil men, for not everyone has faith."
         },
         {
           "number": 3,
-          "text": "so that no one would be unsettled by these trials. You know quite well that we were destined for them."
+          "text": "But the Lord is faithful, and he will strengthen and protect you from the evil one."
         },
         {
           "number": 4,
-          "text": "In fact, when we were with you, we kept telling you that we would be persecuted. And it turned out that way, as you well know."
+          "text": "We have confidence in the Lord that you are doing and will continue to do the things we command."
         },
         {
           "number": 5,
-          "text": "For this reason, when I could stand it no longer, I sent to find out about your faith. I was afraid that in some way the tempter might have tempted you and our efforts might have been useless."
+          "text": "May the Lord direct your hearts into God's love and Christ's perseverance."
         },
         {
           "number": 6,
-          "text": "But Timothy has just now come to us from you and has brought good news about your faith and love. He has told us that you always have pleasant memories of us and that you long to see us, just as we also long to see you."
+          "text": "In the name of the Lord Jesus Christ, we command you, brothers, to keep away from every brother who is idle and does not live according to the teaching you received from us."
         },
         {
           "number": 7,
-          "text": "Therefore, brothers, in all our distress and persecution we were encouraged about you because of your faith."
+          "text": "For you yourselves know how you ought to follow our example. We were not idle when we were with you,"
         },
         {
           "number": 8,
-          "text": "For now we really live, since you are standing firm in the Lord."
+          "text": "nor did we eat anyone's food without paying for it. On the contrary, we worked night and day, laboring and toiling so that we would not be a burden to any of you."
         },
         {
           "number": 9,
-          "text": "How can we thank God enough for you in return for all the joy we have in the presence of our God because of you?"
+          "text": "We did this, not because we do not have the right to such help, but in order to make ourselves a model for you to follow."
         },
         {
           "number": 10,
-          "text": "Night and day we pray most earnestly that we may see you again and supply what is lacking in your faith."
+          "text": "For even when we were with you, we gave you this rule: \"If a man will not work, he shall not eat.\""
         },
         {
           "number": 11,
-          "text": "Now may our God and Father himself and our Lord Jesus clear the way for us to come to you."
+          "text": "We hear that some among you are idle. They are not busy; they are busybodies."
         },
         {
           "number": 12,
-          "text": "May the Lord make your love increase and overflow for each other and for everyone else, just as ours does for you."
+          "text": "Such people we command and urge in the Lord Jesus Christ to settle down and earn the bread they eat."
         },
         {
           "number": 13,
-          "text": "May he strengthen your hearts so that you will be blameless and holy in the presence of our God and Father when our Lord Jesus comes with all his holy ones."
-        }
-      ]
-    },
-    {
-      "book": "1th",
-      "book_name": "데살로니가전서",
-      "english_book_name": "1 Thessalonians",
-      "chapter_number": 4,
-      "korean_verses": [
-        {
-          "number": 1,
-          "text": "<하나님을 기쁘시게 하는 생활> 그러므로 형제들아 우리가 끝으로 주 예수 안에서 너희에게 구하고 권면하노니 너희가 마땅히 어떻게 행하며 하나님을 기쁘시게 할 수 있는지를 우리에게 배웠으니 곧 너희가 행하는 바라 더욱 많이 힘쓰라"
-        },
-        {
-          "number": 2,
-          "text": "우리가 주 예수로 말미암아 너희에게 무슨 명령으로 준 것을 너희가 아느니라"
-        },
-        {
-          "number": 3,
-          "text": "하나님의 뜻은 이것이니 너희의 거룩함이라 곧 음란을 버리고"
-        },
-        {
-          "number": 4,
-          "text": "각각 거룩함과 존귀함으로 자기의 아내 대할 줄을 알고"
-        },
-        {
-          "number": 5,
-          "text": "하나님을 모르는 이방인과 같이 색욕을 따르지 말고"
-        },
-        {
-          "number": 6,
-          "text": "이 일에 분수를 넘어서 형제를 해하지 말라 이는 우리가 너희에게 미리 말하고 증언한 것과 같이 이 모든 일에 주께서 신원하여 주심이라"
-        },
-        {
-          "number": 7,
-          "text": "하나님이 우리를 부르심은 부정하게 하심이 아니요 거룩하게 하심이니"
-        },
-        {
-          "number": 8,
-          "text": "그러므로 저버리는 자는 사람을 저버림이 아니요 너희에게 그의 성령을 주신 하나님을 저버림이니라"
-        },
-        {
-          "number": 9,
-          "text": "형제 사랑에 관하여는 너희에게 쓸 것이 없음은 너희들 자신이 하나님의 가르치심을 받아 서로 사랑함이라"
-        },
-        {
-          "number": 10,
-          "text": "너희가 온 마게도냐 모든 형제에 대하여 과연 이것을 행하도다 형제들아 권하노니 더욱 그렇게 행하고"
-        },
-        {
-          "number": 11,
-          "text": "또 너희에게 명한 것 같이 조용히 자기 일을 하고 너희 손으로 일하기를 힘쓰라"
-        },
-        {
-          "number": 12,
-          "text": "이는 외인에 대하여 단정히 행하고 또한 아무 궁핍함이 없게 하려 함이라"
-        },
-        {
-          "number": 13,
-          "text": "<주의 강림과 죽은 자들의 부활> 형제들아 자는 자들에 관하여는 너희가 알지 못함을 우리가 원하지 아니하노니 이는 소망 없는 다른 이와 같이 슬퍼하지 않게 하려 함이라"
+          "text": "And as for you, brothers, never tire of doing what is right."
         },
         {
           "number": 14,
-          "text": "우리가 예수께서 죽으셨다가 다시 살아나심을 믿을진대 이와 같이 예수 안에서 자는 자들도 하나님이 그와 함께 데리고 오시리라"
+          "text": "If anyone does not obey our instruction in this letter, take special note of him. Do not associate with him, in order that he may feel ashamed."
         },
         {
           "number": 15,
-          "text": "우리가 주의 말씀으로 너희에게 이것을 말하노니 주께서 강림하실 때까지 우리 살아 남아 있는 자도 자는 자보다 결코 앞서지 못하리라"
+          "text": "Yet do not regard him as an enemy, but warn him as a brother."
         },
         {
           "number": 16,
-          "text": "주께서 호령과 천사장의 소리와 하나님의 나팔 소리로 친히 하늘로부터 강림하시리니 그리스도 안에서 죽은 자들이 먼저 일어나고"
+          "text": "Now may the Lord of peace himself give you peace at all times and in every way. The Lord be with all of you."
         },
         {
           "number": 17,
-          "text": "그 후에 우리 살아 남은 자들도 그들과 함께 구름 속으로 끌어 올려 공중에서 주를 영접하게 하시리니 그리하여 우리가 항상 주와 함께 있으리라"
-        },
-        {
-          "number": 18,
-          "text": "그러므로 이러한 말로 서로 위로하라"
-        }
-      ],
-      "niv_verses": [
-        {
-          "number": 1,
-          "text": "Finally, brothers, we instructed you how to live in order to please God, as in fact you are living. Now we ask you and urge you in the Lord Jesus to do this more and more."
-        },
-        {
-          "number": 2,
-          "text": "For you know what instructions we gave you by the authority of the Lord Jesus."
-        },
-        {
-          "number": 3,
-          "text": "It is God's will that you should be sanctified: that you should avoid sexual immorality;"
-        },
-        {
-          "number": 4,
-          "text": "that each of you should learn to control his own body in a way that is holy and honorable,"
-        },
-        {
-          "number": 5,
-          "text": "not in passionate lust like the heathen, who do not know God;"
-        },
-        {
-          "number": 6,
-          "text": "and that in this matter no one should wrong his brother or take advantage of him. The Lord will punish men for all such sins, as we have already told you and warned you."
-        },
-        {
-          "number": 7,
-          "text": "For God did not call us to be impure, but to live a holy life."
-        },
-        {
-          "number": 8,
-          "text": "Therefore, he who rejects this instruction does not reject man but God, who gives you his Holy Spirit."
-        },
-        {
-          "number": 9,
-          "text": "Now about brotherly love we do not need to write to you, for you yourselves have been taught by God to love each other."
-        },
-        {
-          "number": 10,
-          "text": "And in fact, you do love all the brothers throughout Macedonia. Yet we urge you, brothers, to do so more and more."
-        },
-        {
-          "number": 11,
-          "text": "Make it your ambition to lead a quiet life, to mind your own business and to work with your hands, just as we told you,"
-        },
-        {
-          "number": 12,
-          "text": "so that your daily life may win the respect of outsiders and so that you will not be dependent on anybody."
-        },
-        {
-          "number": 13,
-          "text": "Brothers, we do not want you to be ignorant about those who fall asleep, or to grieve like the rest of men, who have no hope."
-        },
-        {
-          "number": 14,
-          "text": "We believe that Jesus died and rose again and so we believe that God will bring with Jesus those who have fallen asleep in him."
-        },
-        {
-          "number": 15,
-          "text": "According to the Lord's own word, we tell you that we who are still alive, who are left till the coming of the Lord, will certainly not precede those who have fallen asleep."
-        },
-        {
-          "number": 16,
-          "text": "For the Lord himself will come down from heaven, with a loud command, with the voice of the archangel and with the trumpet call of God, and the dead in Christ will rise first."
-        },
-        {
-          "number": 17,
-          "text": "After that, we who are still alive and are left will be caught up together with them in the clouds to meet the Lord in the air. And so we will be with the Lord forever."
-        },
-        {
-          "number": 18,
-          "text": "Therefore encourage each other with these words."
-        }
-      ]
-    },
-    {
-      "book": "1th",
-      "book_name": "데살로니가전서",
-      "english_book_name": "1 Thessalonians",
-      "chapter_number": 5,
-      "korean_verses": [
-        {
-          "number": 1,
-          "text": "형제들아 때와 시기에 관하여는 너희에게 쓸 것이 없음은"
-        },
-        {
-          "number": 2,
-          "text": "주의 날이 밤에 도둑 같이 이를 줄을 너희 자신이 자세히 알기 때문이라"
-        },
-        {
-          "number": 3,
-          "text": "그들이 평안하다, 안전하다 할 그 때에 임신한 여자에게 해산의 고통이 이름과 같이 멸망이 갑자기 그들에게 이르리니 결코 피하지 못하리라"
-        },
-        {
-          "number": 4,
-          "text": "형제들아 너희는 어둠에 있지 아니하매 그 날이 도둑 같이 너희에게 임하지 못하리니"
-        },
-        {
-          "number": 5,
-          "text": "너희는 다 빛의 아들이요 낮의 아들이라 우리가 밤이나 어둠에 속하지 아니하나니"
-        },
-        {
-          "number": 6,
-          "text": "그러므로 우리는 다른 이들과 같이 자지 말고 오직 깨어 정신을 차릴지라"
-        },
-        {
-          "number": 7,
-          "text": "자는 자들은 밤에 자고 취하는 자들은 밤에 취하되"
-        },
-        {
-          "number": 8,
-          "text": "우리는 낮에 속하였으니 정신을 차리고 믿음과 사랑의 호심경을 붙이고 구원의 소망의 투구를 쓰자"
-        },
-        {
-          "number": 9,
-          "text": "하나님이 우리를 세우심은 노하심에 이르게 하심이 아니요 오직 우리 주 예수 그리스도로 말미암아 구원을 받게 하심이라"
-        },
-        {
-          "number": 10,
-          "text": "예수께서 우리를 위하여 죽으사 우리로 하여금 깨어 있든지 자든지 자기와 함께 살게 하려 하셨느니라"
-        },
-        {
-          "number": 11,
-          "text": "그러므로 피차 권면하고 서로 덕을 세우기를 너희가 하는 것 같이 하라"
-        },
-        {
-          "number": 12,
-          "text": "<권면과 끝 인사> 형제들아 우리가 너희에게 구하노니 너희 가운데서 수고하고 주 안에서 너희를 다스리며 권하는 자들을 너희가 알고"
-        },
-        {
-          "number": 13,
-          "text": "그들의 역사로 말미암아 사랑 안에서 가장 귀히 여기며 너희끼리 화목하라"
-        },
-        {
-          "number": 14,
-          "text": "또 형제들아 너희를 권면하노니 게으른 자들을 권계하며 마음이 약한 자들을 격려하고 힘이 없는 자들을 붙들어 주며 모든 사람에게 오래 참으라"
-        },
-        {
-          "number": 15,
-          "text": "삼가 누가 누구에게든지 악으로 악을 갚지 말게 하고 서로 대하든지 모든 사람을 대하든지 항상 선을 따르라"
-        },
-        {
-          "number": 16,
-          "text": "항상 기뻐하라"
-        },
-        {
-          "number": 17,
-          "text": "쉬지 말고 기도하라"
-        },
-        {
-          "number": 18,
-          "text": "범사에 감사하라 이것이 그리스도 예수 안에서 너희를 향하신 하나님의 뜻이니라"
-        },
-        {
-          "number": 19,
-          "text": "성령을 소멸하지 말며"
-        },
-        {
-          "number": 20,
-          "text": "예언을 멸시하지 말고"
-        },
-        {
-          "number": 21,
-          "text": "범사에 헤아려 좋은 것을 취하고"
-        },
-        {
-          "number": 22,
-          "text": "악은 어떤 모양이라도 버리라"
-        },
-        {
-          "number": 23,
-          "text": "평강의 하나님이 친히 너희를 온전히 거룩하게 하시고 또 너희의 온 영과 혼과 몸이 우리 주 예수 그리스도께서 강림하실 때에 흠 없게 보전되기를 원하노라"
-        },
-        {
-          "number": 24,
-          "text": "너희를 부르시는 이는 미쁘시니 그가 또한 이루시리라"
-        },
-        {
-          "number": 25,
-          "text": "형제들아 우리를 위하여 기도하라"
-        },
-        {
-          "number": 26,
-          "text": "거룩하게 입맞춤으로 모든 형제에게 문안하라"
-        },
-        {
-          "number": 27,
-          "text": "내가 주를 힘입어 너희를 명하노니 모든 형제에게 이 편지를 읽어 주라"
-        },
-        {
-          "number": 28,
-          "text": "우리 주 예수 그리스도의 은혜가 너희에게 있을지어다"
-        }
-      ],
-      "niv_verses": [
-        {
-          "number": 1,
-          "text": "Now, brothers, about times and dates we do not need to write to you,"
-        },
-        {
-          "number": 2,
-          "text": "for you know very well that the day of the Lord will come like a thief in the night."
-        },
-        {
-          "number": 3,
-          "text": "While people are saying, \"Peace and safety,\" destruction will come on them suddenly, as labor pains on a pregnant woman, and they will not escape."
-        },
-        {
-          "number": 4,
-          "text": "But you, brothers, are not in darkness so that this day should surprise you like a thief."
-        },
-        {
-          "number": 5,
-          "text": "You are all sons of the light and sons of the day. We do not belong to the night or to the darkness."
-        },
-        {
-          "number": 6,
-          "text": "So then, let us not be like others, who are asleep, but let us be alert and self-controlled."
-        },
-        {
-          "number": 7,
-          "text": "For those who sleep, sleep at night, and those who get drunk, get drunk at night."
-        },
-        {
-          "number": 8,
-          "text": "But since we belong to the day, let us be self-controlled, putting on faith and love as a breastplate, and the hope of salvation as a helmet."
-        },
-        {
-          "number": 9,
-          "text": "For God did not appoint us to suffer wrath but to receive salvation through our Lord Jesus Christ."
-        },
-        {
-          "number": 10,
-          "text": "He died for us so that, whether we are awake or asleep, we may live together with him."
-        },
-        {
-          "number": 11,
-          "text": "Therefore encourage one another and build each other up, just as in fact you are doing."
-        },
-        {
-          "number": 12,
-          "text": "Now we ask you, brothers, to respect those who work hard among you, who are over you in the Lord and who admonish you."
-        },
-        {
-          "number": 13,
-          "text": "Hold them in the highest regard in love because of their work. Live in peace with each other."
-        },
-        {
-          "number": 14,
-          "text": "And we urge you, brothers, warn those who are idle, encourage the timid, help the weak, be patient with everyone."
-        },
-        {
-          "number": 15,
-          "text": "Make sure that nobody pays back wrong for wrong, but always try to be kind to each other and to everyone else."
-        },
-        {
-          "number": 16,
-          "text": "Be joyful always;"
-        },
-        {
-          "number": 17,
-          "text": "pray continually;"
-        },
-        {
-          "number": 18,
-          "text": "give thanks in all circumstances, for this is God's will for you in Christ Jesus."
-        },
-        {
-          "number": 19,
-          "text": "Do not put out the Spirit's fire;"
-        },
-        {
-          "number": 20,
-          "text": "do not treat prophecies with contempt."
-        },
-        {
-          "number": 21,
-          "text": "Test everything. Hold on to the good."
-        },
-        {
-          "number": 22,
-          "text": "Avoid every kind of evil."
-        },
-        {
-          "number": 23,
-          "text": "May God himself, the God of peace, sanctify you through and through. May your whole spirit, soul and body be kept blameless at the coming of our Lord Jesus Christ."
-        },
-        {
-          "number": 24,
-          "text": "The one who calls you is faithful and he will do it."
-        },
-        {
-          "number": 25,
-          "text": "Brothers, pray for us."
-        },
-        {
-          "number": 26,
-          "text": "Greet all the brothers with a holy kiss."
-        },
-        {
-          "number": 27,
-          "text": "I charge you before the Lord to have this letter read to all the brothers."
+          "text": "I, Paul, write this greeting in my own hand, which is the distinguishing mark in all my letters. This is how I write."
         }
       ]
     }
