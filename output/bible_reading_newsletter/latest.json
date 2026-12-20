@@ -1,285 +1,519 @@
 {
-  "target_date": "2026-12-20",
-  "reference": "베드로전서 4-5장",
-  "generated_at": "2026-12-19T22:46:59Z",
+  "target_date": "2026-12-21",
+  "reference": "베드로후서 1-3장",
+  "generated_at": "2026-12-20T23:04:55Z",
   "chapters": [
     {
-      "book": "1pe",
-      "book_name": "베드로전서",
-      "english_book_name": "1 Peter",
-      "chapter_number": 4,
+      "book": "2pe",
+      "book_name": "베드로후서",
+      "english_book_name": "2 Peter",
+      "chapter_number": 1,
       "korean_verses": [
         {
           "number": 1,
-          "text": "<하나님의 은혜를 맡은 선한 청지기> 그리스도께서 이미 육체의 고난을 받으셨으니 너희도 같은 마음으로 갑옷을 삼으라 이는 육체의 고난을 받은 자는 죄를 그쳤음이니"
+          "text": "<부르심과 택하심> 예수 그리스도의 종이며 사도인 시몬 베드로는 우리 하나님과 구주 예수 그리스도의 의를 힘입어 동일하게 보배로운 믿음을 우리와 함께 받은 자들에게 편지하노니"
         },
         {
           "number": 2,
-          "text": "그 후로는 다시 사람의 정욕을 따르지 않고 하나님의 뜻을 따라 육체의 남은 때를 살게 하려 함이라"
+          "text": "하나님과 우리 주 예수를 앎으로 은혜와 평강이 너희에게 더욱 많을지어다"
         },
         {
           "number": 3,
-          "text": "너희가 음란과 정욕과 술취함과 방탕과 향락과 무법한 우상 숭배를 하여 이방인의 뜻을 따라 행한 것은 지나간 때로 족하도다"
+          "text": "그의 신기한 능력으로 생명과 경건에 속한 모든 것을 우리에게 주셨으니 이는 자기의 영광과 덕으로써 우리를 부르신 이를 앎으로 말미암음이라"
         },
         {
           "number": 4,
-          "text": "이러므로 너희가 그들과 함께 그런 극한 방탕에 달음질하지 아니하는 것을 그들이 이상히 여겨 비방하나"
+          "text": "이로써 그 보배롭고 지극히 큰 약속을 우리에게 주사 이 약속으로 말미암아 너희가 정욕 때문에 세상에서 썩어질 것을 피하여 신성한 성품에 참여하는 자가 되게 하려 하셨느니라"
         },
         {
           "number": 5,
-          "text": "그들이 산 자와 죽은 자를 심판하기로 예비하신 이에게 사실대로 고하리라"
+          "text": "그러므로 너희가 더욱 힘써 너희 믿음에 덕을, 덕에 지식을,"
         },
         {
           "number": 6,
-          "text": "이를 위하여 죽은 자들에게도 복음이 전파되었으니 이는 육체로는 사람으로 심판을 받으나 영으로는 하나님을 따라 살게 하려 함이라"
+          "text": "지식에 절제를, 절제에 인내를, 인내에 경건을,"
         },
         {
           "number": 7,
-          "text": "만물의 마지막이 가까이 왔으니 그러므로 너희는 정신을 차리고 근신하여 기도하라"
+          "text": "경건에 형제 우애를, 형제 우애에 사랑을 더하라"
         },
         {
           "number": 8,
-          "text": "무엇보다도 뜨겁게 서로 사랑할지니 사랑은 허다한 죄를 덮느니라"
+          "text": "이런 것이 너희에게 있어 흡족한즉 너희로 우리 주 예수 그리스도를 알기에 게으르지 않고 열매 없는 자가 되지 않게 하려니와"
         },
         {
           "number": 9,
-          "text": "서로 대접하기를 원망 없이 하고"
+          "text": "이런 것이 없는 자는 맹인이라 멀리 보지 못하고 그의 옛 죄가 깨끗하게 된 것을 잊었느니라"
         },
         {
           "number": 10,
-          "text": "각각 은사를 받은 대로 하나님의 여러 가지 은혜를 맡은 선한 청지기 같이 서로 봉사하라"
+          "text": "그러므로 형제들아 더욱 힘써 너희 부르심과 택하심을 굳게 하라 너희가 이것을 행한즉 언제든지 실족하지 아니하리라"
         },
         {
           "number": 11,
-          "text": "만일 누가 말하려면 하나님의 말씀을 하는 것 같이 하고 누가 봉사하려면 하나님이 공급하시는 힘으로 하는 것 같이 하라 이는 범사에 예수 그리스도로 말미암아 하나님이 영광을 받으시게 하려 함이니 그에게 영광과 권능이 세세에 무궁하도록 있느니라 아멘"
+          "text": "이같이 하면 우리 주 곧 구주 예수 그리스도의 영원한 나라에 들어감을 넉넉히 너희에게 주시리라"
         },
         {
           "number": 12,
-          "text": "<그리스도인이 받을 고난> 사랑하는 자들아 너희를 연단하려고 오는 불 시험을 이상한 일 당하는 것 같이 이상히 여기지 말고"
+          "text": "<그리스도의 영광과 성경의 예언> 그러므로 너희가 이것을 알고 이미 있는 진리에 서 있으나 내가 항상 너희에게 생각나게 하려 하노라"
         },
         {
           "number": 13,
-          "text": "오히려 너희가 그리스도의 고난에 참여하는 것으로 즐거워하라 이는 그의 영광을 나타내실 때에 너희로 즐거워하고 기뻐하게 하려 함이라"
+          "text": "내가 이 장막에 있을 동안에 너희를 일깨워 생각나게 함이 옳은 줄로 여기노니"
         },
         {
           "number": 14,
-          "text": "너희가 그리스도의 이름으로 치욕을 당하면 복 있는 자로다 영광의 영 곧 하나님의 영이 너희 위에 계심이라"
+          "text": "이는 우리 주 예수 그리스도께서 내게 지시하신 것 같이 나도 나의 장막을 벗어날 것이 임박한 줄을 앎이라"
         },
         {
           "number": 15,
-          "text": "너희 중에 누구든지 살인이나 도둑질이나 악행이나 남의 일을 간섭하는 자로 고난을 받지 말려니와"
+          "text": "내가 힘써 너희로 하여금 내가 떠난 후에라도 어느 때나 이런 것을 생각나게 하려 하노라"
         },
         {
           "number": 16,
-          "text": "만일 그리스도인으로 고난을 받으면 부끄러워하지 말고 도리어 그 이름으로 하나님께 영광을 돌리라"
+          "text": "우리 주 예수 그리스도의 능력과 강림하심을 너희에게 알게 한 것이 교묘히 만든 이야기를 따른 것이 아니요 우리는 그의 크신 위엄을 친히 본 자라"
         },
         {
           "number": 17,
-          "text": "하나님의 집에서 심판을 시작할 때가 되었나니 만일 우리에게 먼저 하면 하나님의 복음을 순종하지 아니하는 자들의 그 마지막은 어떠하며"
+          "text": "지극히 큰 영광 중에서 이러한 소리가 그에게 나기를 이는 내 사랑하는 아들이요 내 기뻐하는 자라 하실 때에 그가 하나님 아버지께 존귀와 영광을 받으셨느니라"
         },
         {
           "number": 18,
-          "text": "또 의인이 겨우 구원을 받으면 경건하지 아니한 자와 죄인은 어디에 서리요"
+          "text": "이 소리는 우리가 그와 함께 거룩한 산에 있을 때에 하늘로부터 난 것을 들은 것이라"
         },
         {
           "number": 19,
-          "text": "그러므로 하나님의 뜻대로 고난을 받는 자들은 또한 선을 행하는 가운데에 그 영혼을 미쁘신 창조주께 의탁할지어다"
+          "text": "또 우리에게는 더 확실한 예언이 있어 어두운 데를 비추는 등불과 같으니 날이 새어 샛별이 너희 마음에 떠오르기까지 너희가 이것을 주의하는 것이 옳으니라"
+        },
+        {
+          "number": 20,
+          "text": "먼저 알 것은 성경의 모든 예언은 사사로이 풀 것이 아니니"
+        },
+        {
+          "number": 21,
+          "text": "예언은 언제든지 사람의 뜻으로 낸 것이 아니요 오직 성령의 감동하심을 받은 사람들이 하나님께 받아 말한 것임이라"
         }
       ],
       "niv_verses": [
         {
           "number": 1,
-          "text": "Therefore, since Christ suffered in his body, arm yourselves also with the same attitude, because he who has suffered in his body is done with sin."
+          "text": "Simon Peter, a servant and apostle of Jesus Christ, To those who through the righteousness of our God and Savior Jesus Christ have received a faith as precious as ours:"
         },
         {
           "number": 2,
-          "text": "As a result, he does not live the rest of his earthly life for evil human desires, but rather for the will of God."
+          "text": "Grace and peace be yours in abundance through the knowledge of God and of Jesus our Lord."
         },
         {
           "number": 3,
-          "text": "For you have spent enough time in the past doing what pagans choose to do--living in debauchery, lust, drunkenness, orgies, carousing and detestable idolatry."
+          "text": "His divine power has given us everything we need for life and godliness through our knowledge of him who called us by his own glory and goodness."
         },
         {
           "number": 4,
-          "text": "They think it strange that you do not plunge with them into the same flood of dissipation, and they heap abuse on you."
+          "text": "Through these he has given us his very great and precious promises, so that through them you may participate in the divine nature and escape the corruption in the world caused by evil desires."
         },
         {
           "number": 5,
-          "text": "But they will have to give account to him who is ready to judge the living and the dead."
+          "text": "For this very reason, make every effort to add to your faith goodness; and to goodness, knowledge;"
         },
         {
           "number": 6,
-          "text": "For this is the reason the gospel was preached even to those who are now dead, so that they might be judged according to men in regard to the body, but live according to God in regard to the spirit."
+          "text": "and to knowledge, self-control; and to self-control, perseverance; and to perseverance, godliness;"
         },
         {
           "number": 7,
-          "text": "The end of all things is near. Therefore be clear minded and self-controlled so that you can pray."
+          "text": "and to godliness, brotherly kindness; and to brotherly kindness, love."
         },
         {
           "number": 8,
-          "text": "Above all, love each other deeply, because love covers over a multitude of sins."
+          "text": "For if you possess these qualities in increasing measure, they will keep you from being ineffective and unproductive in your knowledge of our Lord Jesus Christ."
         },
         {
           "number": 9,
-          "text": "Offer hospitality to one another without grumbling."
+          "text": "But if anyone does not have them, he is nearsighted and blind, and has forgotten that he has been cleansed from his past sins."
         },
         {
           "number": 10,
-          "text": "Each one should use whatever gift he has received to serve others, faithfully administering God's grace in its various forms."
+          "text": "Therefore, my brothers, be all the more eager to make your calling and election sure. For if you do these things, you will never fall,"
         },
         {
           "number": 11,
-          "text": "If anyone speaks, he should do it as one speaking the very words of God. If anyone serves, he should do it with the strength God provides, so that in all things God may be praised through Jesus Christ. To him be the glory and the power for ever and ever. Amen."
+          "text": "and you will receive a rich welcome into the eternal kingdom of our Lord and Savior Jesus Christ."
         },
         {
           "number": 12,
-          "text": "Dear friends, do not be surprised at the painful trial you are suffering, as though something strange were happening to you."
+          "text": "So I will always remind you of these things, even though you know them and are firmly established in the truth you now have."
         },
         {
           "number": 13,
-          "text": "But rejoice that you participate in the sufferings of Christ, so that you may be overjoyed when his glory is revealed."
+          "text": "I think it is right to refresh your memory as long as I live in the tent of this body,"
         },
         {
           "number": 14,
-          "text": "If you are insulted because of the name of Christ, you are blessed, for the Spirit of glory and of God rests on you."
+          "text": "because I know that I will soon put it aside, as our Lord Jesus Christ has made clear to me."
         },
         {
           "number": 15,
-          "text": "If you suffer, it should not be as a murderer or thief or any other kind of criminal, or even as a meddler."
+          "text": "And I will make every effort to see that after my departure you will always be able to remember these things."
         },
         {
           "number": 16,
-          "text": "However, if you suffer as a Christian, do not be ashamed, but praise God that you bear that name."
+          "text": "We did not follow cleverly invented stories when we told you about the power and coming of our Lord Jesus Christ, but we were eyewitnesses of his majesty."
         },
         {
           "number": 17,
-          "text": "For it is time for judgment to begin with the family of God; and if it begins with us, what will the outcome be for those who do not obey the gospel of God?"
+          "text": "For he received honor and glory from God the Father when the voice came to him from the Majestic Glory, saying, \"This is my Son, whom I love; with him I am well pleased.\""
         },
         {
           "number": 18,
-          "text": "And, \"If it is hard for the righteous to be saved, what will become of the ungodly and the sinner?\""
+          "text": "We ourselves heard this voice that came from heaven when we were with him on the sacred mountain."
         },
         {
           "number": 19,
-          "text": "So then, those who suffer according to God's will should commit themselves to their faithful Creator and continue to do good."
+          "text": "And we have the word of the prophets made more certain, and you will do well to pay attention to it, as to a light shining in a dark place, until the day dawns and the morning star rises in your hearts."
+        },
+        {
+          "number": 20,
+          "text": "Above all, you must understand that no prophecy of Scripture came about by the prophet's own interpretation."
+        },
+        {
+          "number": 21,
+          "text": "For prophecy never had its origin in the will of man, but men spoke from God as they were carried along by the Holy Spirit."
         }
       ]
     },
     {
-      "book": "1pe",
-      "book_name": "베드로전서",
-      "english_book_name": "1 Peter",
-      "chapter_number": 5,
+      "book": "2pe",
+      "book_name": "베드로후서",
+      "english_book_name": "2 Peter",
+      "chapter_number": 2,
       "korean_verses": [
         {
           "number": 1,
-          "text": "<하나님의 양 무리를 치라> 너희 중 장로들에게 권하노니 나는 함께 장로 된 자요 그리스도의 고난의 증인이요 나타날 영광에 참여할 자니라"
+          "text": "<거짓 선지자들과 거짓 선생들(유 4-13)> 그러나 백성 가운데 또한 거짓 선지자들이 일어났었나니 이와 같이 너희 중에도 거짓 선생들이 있으리라 그들은 멸망하게 할 이단을 가만히 끌어들여 자기들을 사신 주를 부인하고 임박한 멸망을 스스로 취하는 자들이라"
         },
         {
           "number": 2,
-          "text": "너희 중에 있는 하나님의 양 무리를 치되 억지로 하지 말고 하나님의 뜻을 따라 자원함으로 하며 더러운 이득을 위하여 하지 말고 기꺼이 하며"
+          "text": "여럿이 그들의 호색하는 것을 따르리니 이로 말미암아 진리의 도가 비방을 받을 것이요"
         },
         {
           "number": 3,
-          "text": "맡은 자들에게 주장하는 자세를 하지 말고 양 무리의 본이 되라"
+          "text": "그들이 탐심으로써 지어낸 말을 가지고 너희로 이득을 삼으니 그들의 심판은 옛적부터 지체하지 아니하며 그들의 멸망은 잠들지 아니하느니라"
         },
         {
           "number": 4,
-          "text": "그리하면 목자장이 나타나실 때에 시들지 아니하는 영광의 관을 얻으리라"
+          "text": "하나님이 범죄한 천사들을 용서하지 아니하시고 지옥에 던져 어두운 구덩이에 두어 심판 때까지 지키게 하셨으며"
         },
         {
           "number": 5,
-          "text": "젊은 자들아 이와 같이 장로들에게 순종하고 다 서로 겸손으로 허리를 동이라 하나님은 교만한 자를 대적하시되 겸손한 자들에게는 은혜를 주시느니라"
+          "text": "옛 세상을 용서하지 아니하시고 오직 의를 전파하는 노아와 그 일곱 식구를 보존하시고 경건하지 아니한 자들의 세상에 홍수를 내리셨으며"
         },
         {
           "number": 6,
-          "text": "그러므로 하나님의 능하신 손 아래에서 겸손하라 때가 되면 너희를 높이시리라"
+          "text": "소돔과 고모라 성을 멸망하기로 정하여 재가 되게 하사 후세에 경건하지 아니할 자들에게 본을 삼으셨으며"
         },
         {
           "number": 7,
-          "text": "너희 염려를 다 주께 맡기라 이는 그가 너희를 돌보심이라"
+          "text": "무법한 자들의 음란한 행실로 말미암아 고통 당하는 의로운 롯을 건지셨으니"
         },
         {
           "number": 8,
-          "text": "근신하라 깨어라 너희 대적 마귀가 우는 사자 같이 두루 다니며 삼킬 자를 찾나니"
+          "text": "(이는 이 의인이 그들 중에 거하여 날마다 저 불법한 행실을 보고 들음으로 그 의로운 심령이 상함이라)"
         },
         {
           "number": 9,
-          "text": "너희는 믿음을 굳건하게 하여 그를 대적하라 이는 세상에 있는 너희 형제들도 동일한 고난을 당하는 줄을 앎이라"
+          "text": "주께서 경건한 자는 시험에서 건지실 줄 아시고 불의한 자는 형벌 아래에 두어 심판 날까지 지키시며"
         },
         {
           "number": 10,
-          "text": "모든 은혜의 하나님 곧 그리스도 안에서 너희를 부르사 자기의 영원한 영광에 들어가게 하신 이가 잠깐 고난을 당한 너희를 친히 온전하게 하시며 굳건하게 하시며 강하게 하시며 터를 견고하게 하시리라"
+          "text": "특별히 육체를 따라 더러운 정욕 가운데서 행하며 주관하는 이를 멸시하는 자들에게는 형벌할 줄 아시느니라 이들은 당돌하고 자긍하며 떨지 않고 영광 있는 자들을 비방하거니와"
         },
         {
           "number": 11,
-          "text": "권능이 세세무궁하도록 그에게 있을지어다 아멘"
+          "text": "더 큰 힘과 능력을 가진 천사들도 주 앞에서 그들을 거슬러 비방하는 고발을 하지 아니하느니라"
         },
         {
           "number": 12,
-          "text": "<끝 인사> 내가 신실한 형제로 아는 실루아노로 말미암아 너희에게 간단히 써서 권하고 이것이 하나님의 참된 은혜임을 증언하노니 너희는 이 은혜에 굳게 서라"
+          "text": "그러나 이 사람들은 본래 잡혀 죽기 위하여 난 이성 없는 짐승 같아서 그 알지 못하는 것을 비방하고 그들의 멸망 가운데서 멸망을 당하며"
         },
         {
           "number": 13,
-          "text": "택하심을 함께 받은 바벨론에 있는 교회가 너희에게 문안하고 내 아들 마가도 그리하느니라"
+          "text": "불의의 값으로 불의를 당하며 낮에 즐기고 노는 것을 기쁘게 여기는 자들이니 점과 흠이라 너희와 함께 연회할 때에 그들의 속임수로 즐기고 놀며"
         },
         {
           "number": 14,
-          "text": "너희는 사랑의 입맞춤으로 서로 문안하라 그리스도 안에 있는 너희 모든 이에게 평강이 있을지어다"
+          "text": "음심이 가득한 눈을 가지고 범죄하기를 그치지 아니하고 굳세지 못한 영혼들을 유혹하며 탐욕에 연단된 마음을 가진 자들이니 저주의 자식이라"
+        },
+        {
+          "number": 15,
+          "text": "그들이 바른 길을 떠나 미혹되어 브올의 아들 발람의 길을 따르는도다 그는 불의의 삯을 사랑하다가"
+        },
+        {
+          "number": 16,
+          "text": "자기의 불법으로 말미암아 책망을 받되 말하지 못하는 나귀가 사람의 소리로 말하여 이 선지자의 미친 행동을 저지하였느니라"
+        },
+        {
+          "number": 17,
+          "text": "이 사람들은 물 없는 샘이요 광풍에 밀려 가는 안개니 그들을 위하여 캄캄한 어둠이 예비되어 있나니"
+        },
+        {
+          "number": 18,
+          "text": "그들이 허탄한 자랑의 말을 토하며 그릇되게 행하는 사람들에게서 겨우 피한 자들을 음란으로써 육체의 정욕 중에서 유혹하는도다"
+        },
+        {
+          "number": 19,
+          "text": "그들에게 자유를 준다 하여도 자신들은 멸망의 종들이니 누구든지 진 자는 이긴 자의 종이 됨이라"
+        },
+        {
+          "number": 20,
+          "text": "만일 그들이 우리 주 되신 구주 예수 그리스도를 앎으로 세상의 더러움을 피한 후에 다시 그 중에 얽매이고 지면 그 나중 형편이 처음보다 더 심하리니"
+        },
+        {
+          "number": 21,
+          "text": "의의 도를 안 후에 받은 거룩한 명령을 저버리는 것보다 알지 못하는 것이 도리어 그들에게 나으니라"
+        },
+        {
+          "number": 22,
+          "text": "참된 속담에 이르기를 개가 그 토하였던 것에 돌아가고 돼지가 씻었다가 더러운 구덩이에 도로 누웠다 하는 말이 그들에게 응하였도다"
         }
       ],
       "niv_verses": [
         {
           "number": 1,
-          "text": "To the elders among you, I appeal as a fellow elder, a witness of Christ's sufferings and one who also will share in the glory to be revealed:"
+          "text": "But there were also false prophets among the people, just as there will be false teachers among you. They will secretly introduce destructive heresies, even denying the sovereign Lord who bought them--bringing swift destruction on themselves."
         },
         {
           "number": 2,
-          "text": "Be shepherds of God's flock that is under your care, serving as overseers--not because you must, but because you are willing, as God wants you to be; not greedy for money, but eager to serve;"
+          "text": "Many will follow their shameful ways and will bring the way of truth into disrepute."
         },
         {
           "number": 3,
-          "text": "not lording it over those entrusted to you, but being examples to the flock."
+          "text": "In their greed these teachers will exploit you with stories they have made up. Their condemnation has long been hanging over them, and their destruction has not been sleeping."
         },
         {
           "number": 4,
-          "text": "And when the Chief Shepherd appears, you will receive the crown of glory that will never fade away."
+          "text": "For if God did not spare angels when they sinned, but sent them to hell, putting them into gloomy dungeons to be held for judgment;"
         },
         {
           "number": 5,
-          "text": "Young men, in the same way be submissive to those who are older. All of you, clothe yourselves with humility toward one another, because, \"God opposes the proud but gives grace to the humble.\""
+          "text": "if he did not spare the ancient world when he brought the flood on its ungodly people, but protected Noah, a preacher of righteousness, and seven others;"
         },
         {
           "number": 6,
-          "text": "Humble yourselves, therefore, under God's mighty hand, that he may lift you up in due time."
+          "text": "if he condemned the cities of Sodom and Gomorrah by burning them to ashes, and made them an example of what is going to happen to the ungodly;"
         },
         {
           "number": 7,
-          "text": "Cast all your anxiety on him because he cares for you."
+          "text": "and if he rescued Lot, a righteous man, who was distressed by the filthy lives of lawless men"
         },
         {
           "number": 8,
-          "text": "Be self-controlled and alert. Your enemy the devil prowls around like a roaring lion looking for someone to devour."
+          "text": "(for that righteous man, living among them day after day, was tormented in his righteous soul by the lawless deeds he saw and heard)--"
         },
         {
           "number": 9,
-          "text": "Resist him, standing firm in the faith, because you know that your brothers throughout the world are undergoing the same kind of sufferings."
+          "text": "if this is so, then the Lord knows how to rescue godly men from trials and to hold the unrighteous for the day of judgment, while continuing their punishment."
         },
         {
           "number": 10,
-          "text": "And the God of all grace, who called you to his eternal glory in Christ, after you have suffered a little while, will himself restore you and make you strong, firm and steadfast."
+          "text": "This is especially true of those who follow the corrupt desire of the sinful nature and despise authority. Bold and arrogant, these men are not afraid to slander celestial beings;"
         },
         {
           "number": 11,
-          "text": "To him be the power for ever and ever. Amen."
+          "text": "yet even angels, although they are stronger and more powerful, do not bring slanderous accusations against such beings in the presence of the Lord."
         },
         {
           "number": 12,
-          "text": "With the help of Silas, whom I regard as a faithful brother, I have written to you briefly, encouraging you and testifying that this is the true grace of God. Stand fast in it."
+          "text": "But these men blaspheme in matters they do not understand. They are like brute beasts, creatures of instinct, born only to be caught and destroyed, and like beasts they too will perish."
         },
         {
           "number": 13,
-          "text": "She who is in Babylon, chosen together with you, sends you her greetings, and so does my son Mark."
+          "text": "They will be paid back with harm for the harm they have done. Their idea of pleasure is to carouse in broad daylight. They are blots and blemishes, reveling in their pleasures while they feast with you."
+        },
+        {
+          "number": 14,
+          "text": "With eyes full of adultery, they never stop sinning; they seduce the unstable; they are experts in greed--an accursed brood!"
+        },
+        {
+          "number": 15,
+          "text": "They have left the straight way and wandered off to follow the way of Balaam son of Beor, who loved the wages of wickedness."
+        },
+        {
+          "number": 16,
+          "text": "But he was rebuked for his wrongdoing by a donkey--a beast without speech--who spoke with a man's voice and restrained the prophet's madness."
+        },
+        {
+          "number": 17,
+          "text": "These men are springs without water and mists driven by a storm. Blackest darkness is reserved for them."
+        },
+        {
+          "number": 18,
+          "text": "For they mouth empty, boastful words and, by appealing to the lustful desires of sinful human nature, they entice people who are just escaping from those who live in error."
+        },
+        {
+          "number": 19,
+          "text": "They promise them freedom, while they themselves are slaves of depravity--for a man is a slave to whatever has mastered him."
+        },
+        {
+          "number": 20,
+          "text": "If they have escaped the corruption of the world by knowing our Lord and Savior Jesus Christ and are again entangled in it and overcome, they are worse off at the end than they were at the beginning."
+        },
+        {
+          "number": 21,
+          "text": "It would have been better for them not to have known the way of righteousness, than to have known it and then to turn their backs on the sacred command that was passed on to them."
+        },
+        {
+          "number": 22,
+          "text": "Of them the proverbs are true: \"A dog returns to its vomit,\" and, \"A sow that is washed goes back to her wallowing in the mud.\""
+        }
+      ]
+    },
+    {
+      "book": "2pe",
+      "book_name": "베드로후서",
+      "english_book_name": "2 Peter",
+      "chapter_number": 3,
+      "korean_verses": [
+        {
+          "number": 1,
+          "text": "<하나님의 날> 사랑하는 자들아 내가 이제 이 둘째 편지를 너희에게 쓰노니 이 두 편지로 너희의 진실한 마음을 일깨워 생각나게 하여"
+        },
+        {
+          "number": 2,
+          "text": "곧 거룩한 선지자들이 예언한 말씀과 주 되신 구주께서 너희의 사도들로 말미암아 명하신 것을 기억하게 하려 하노라"
+        },
+        {
+          "number": 3,
+          "text": "먼저 이것을 알지니 말세에 조롱하는 자들이 와서 자기의 정욕을 따라 행하며 조롱하여"
+        },
+        {
+          "number": 4,
+          "text": "이르되 주께서 강림하신다는 약속이 어디 있느냐 조상들이 잔 후로부터 만물이 처음 창조될 때와 같이 그냥 있다 하니"
+        },
+        {
+          "number": 5,
+          "text": "이는 하늘이 옛적부터 있는 것과 땅이 물에서 나와 물로 성립된 것도 하나님의 말씀으로 된 것을 그들이 일부러 잊으려 함이로다"
+        },
+        {
+          "number": 6,
+          "text": "이로 말미암아 그 때에 세상은 물이 넘침으로 멸망하였으되"
+        },
+        {
+          "number": 7,
+          "text": "이제 하늘과 땅은 그 동일한 말씀으로 불사르기 위하여 보호하신 바 되어 경건하지 아니한 사람들의 심판과 멸망의 날까지 보존하여 두신 것이니라"
+        },
+        {
+          "number": 8,
+          "text": "사랑하는 자들아 주께는 하루가 천 년 같고 천 년이 하루 같다는 이 한 가지를 잊지 말라"
+        },
+        {
+          "number": 9,
+          "text": "주의 약속은 어떤 이들이 더디다고 생각하는 것 같이 더딘 것이 아니라 오직 주께서는 너희를 대하여 오래 참으사 아무도 멸망하지 아니하고 다 회개하기에 이르기를 원하시느니라"
+        },
+        {
+          "number": 10,
+          "text": "그러나 주의 날이 도둑 같이 오리니 그 날에는 하늘이 큰 소리로 떠나가고 물질이 뜨거운 불에 풀어지고 땅과 그 중에 있는 모든 일이 드러나리로다"
+        },
+        {
+          "number": 11,
+          "text": "이 모든 것이 이렇게 풀어지리니 너희가 어떠한 사람이 되어야 마땅하냐 거룩한 행실과 경건함으로"
+        },
+        {
+          "number": 12,
+          "text": "하나님의 날이 임하기를 바라보고 간절히 사모하라 그 날에 하늘이 불에 타서 풀어지고 물질이 뜨거운 불에 녹아지려니와"
+        },
+        {
+          "number": 13,
+          "text": "우리는 그의 약속대로 의가 있는 곳인 새 하늘과 새 땅을 바라보도다"
+        },
+        {
+          "number": 14,
+          "text": "그러므로 사랑하는 자들아 너희가 이것을 바라보나니 주 앞에서 점도 없고 흠도 없이 평강 가운데서 나타나기를 힘쓰라"
+        },
+        {
+          "number": 15,
+          "text": "또 우리 주의 오래 참으심이 구원이 될 줄로 여기라 우리가 사랑하는 형제 바울도 그 받은 지혜대로 너희에게 이같이 썼고"
+        },
+        {
+          "number": 16,
+          "text": "또 그 모든 편지에도 이런 일에 관하여 말하였으되 그 중에 알기 어려운 것이 더러 있으니 무식한 자들과 굳세지 못한 자들이 다른 성경과 같이 그것도 억지로 풀다가 스스로 멸망에 이르느니라"
+        },
+        {
+          "number": 17,
+          "text": "그러므로 사랑하는 자들아 너희가 이것을 미리 알았은즉 무법한 자들의 미혹에 이끌려 너희가 굳센 데서 떨어질까 삼가라"
+        },
+        {
+          "number": 18,
+          "text": "오직 우리 주 곧 구주 예수 그리스도의 은혜와 그를 아는 지식에서 자라 가라 영광이 이제와 영원한 날까지 그에게 있을지어다3)"
+        }
+      ],
+      "niv_verses": [
+        {
+          "number": 1,
+          "text": "Dear friends, this is now my second letter to you. I have written both of them as reminders to stimulate you to wholesome thinking."
+        },
+        {
+          "number": 2,
+          "text": "I want you to recall the words spoken in the past by the holy prophets and the command given by our Lord and Savior through your apostles."
+        },
+        {
+          "number": 3,
+          "text": "First of all, you must understand that in the last days scoffers will come, scoffing and following their own evil desires."
+        },
+        {
+          "number": 4,
+          "text": "They will say, \"Where is this 'coming' he promised? Ever since our fathers died, everything goes on as it has since the beginning of creation.\""
+        },
+        {
+          "number": 5,
+          "text": "But they deliberately forget that long ago by God's word the heavens existed and the earth was formed out of water and by water."
+        },
+        {
+          "number": 6,
+          "text": "By these waters also the world of that time was deluged and destroyed."
+        },
+        {
+          "number": 7,
+          "text": "By the same word the present heavens and earth are reserved for fire, being kept for the day of judgment and destruction of ungodly men."
+        },
+        {
+          "number": 8,
+          "text": "But do not forget this one thing, dear friends: With the Lord a day is like a thousand years, and a thousand years are like a day."
+        },
+        {
+          "number": 9,
+          "text": "The Lord is not slow in keeping his promise, as some understand slowness. He is patient with you, not wanting anyone to perish, but everyone to come to repentance."
+        },
+        {
+          "number": 10,
+          "text": "But the day of the Lord will come like a thief. The heavens will disappear with a roar; the elements will be destroyed by fire, and the earth and everything in it will be laid bare."
+        },
+        {
+          "number": 11,
+          "text": "Since everything will be destroyed in this way, what kind of people ought you to be? You ought to live holy and godly lives"
+        },
+        {
+          "number": 12,
+          "text": "as you look forward to the day of God and speed its coming. That day will bring about the destruction of the heavens by fire, and the elements will melt in the heat."
+        },
+        {
+          "number": 13,
+          "text": "But in keeping with his promise we are looking forward to a new heaven and a new earth, the home of righteousness."
+        },
+        {
+          "number": 14,
+          "text": "So then, dear friends, since you are looking forward to this, make every effort to be found spotless, blameless and at peace with him."
+        },
+        {
+          "number": 15,
+          "text": "Bear in mind that our Lord's patience means salvation, just as our dear brother Paul also wrote you with the wisdom that God gave him."
+        },
+        {
+          "number": 16,
+          "text": "He writes the same way in all his letters, speaking in them of these matters. His letters contain some things that are hard to understand, which ignorant and unstable people distort, as they do the other Scriptures, to their own destruction."
+        },
+        {
+          "number": 17,
+          "text": "Therefore, dear friends, since you already know this, be on your guard so that you may not be carried away by the error of lawless men and fall from your secure position."
         }
       ]
     }
