@@ -1,443 +1,603 @@
 {
-  "target_date": "2026-12-23",
-  "reference": "요한이서 1장, 요한삼서 1장, 유다서 1장",
-  "generated_at": "2026-12-23T00:10:10Z",
+  "target_date": "2026-12-24",
+  "reference": "요한계시록 1-3장",
+  "generated_at": "2026-12-23T23:56:53Z",
   "chapters": [
     {
-      "book": "2jo",
-      "book_name": "요한이서",
-      "english_book_name": "2 John",
+      "book": "rev",
+      "book_name": "요한계시록",
+      "english_book_name": "Revelation",
       "chapter_number": 1,
       "korean_verses": [
         {
           "number": 1,
-          "text": "<인사> 장로인 나는 택하심을 받은 부녀와 그의 자녀들에게 편지하노니 내가 참으로 사랑하는 자요 나뿐 아니라 진리를 아는 모든 자도 그리하는 것은"
+          "text": "<표제와 인사> 예수 그리스도의 계시라 이는 하나님이 그에게 주사 반드시 속히 일어날 일들을 그 종들에게 보이시려고 그의 천사를 그 종 요한에게 보내어 알게 하신 것이라"
         },
         {
           "number": 2,
-          "text": "우리 안에 거하여 영원히 우리와 함께 할 진리로 말미암음이로다"
+          "text": "요한은 하나님의 말씀과 예수 그리스도의 증거 곧 자기가 본 것을 다 증언하였느니라"
         },
         {
           "number": 3,
-          "text": "은혜와 긍휼과 평강이 하나님 아버지와 아버지의 아들 예수 그리스도께로부터 진리와 사랑 가운데서 우리와 함께 있으리라"
+          "text": "이 예언의 말씀을 읽는 자와 듣는 자와 그 가운데에 기록한 것을 지키는 자는 복이 있나니 때가 가까움이라"
         },
         {
           "number": 4,
-          "text": "<진리와 사랑> 너의 자녀들 중에 우리가 아버지께 받은 계명대로 진리를 행하는 자를 내가 보니 심히 기쁘도다"
+          "text": "요한은 아시아에 있는 일곱 교회에 편지하노니 이제도 계시고 전에도 계셨고 장차 오실 이시며 그의 보좌 앞에 있는 일곱 영과"
         },
         {
           "number": 5,
-          "text": "부녀여, 내가 이제 네게 구하노니 서로 사랑하자 이는 새 계명 같이 네게 쓰는 것이 아니요 처음부터 우리가 가진 것이라"
+          "text": "또 충성된 증인으로 죽은 자들 가운데에서 먼저 나시고 땅의 임금들의 머리가 되신 예수 그리스도로 말미암아 은혜와 평강이 너희에게 있기를 원하노라 우리를 사랑하사 그의 피로 우리 죄에서 우리를 해방하시고"
         },
         {
           "number": 6,
-          "text": "또 사랑은 이것이니 우리가 그 계명을 따라 행하는 것이요 계명은 이것이니 너희가 처음부터 들은 바와 같이 그 가운데서 행하라 하심이라"
+          "text": "그의 아버지 하나님을 위하여 우리를 나라와 제사장으로 삼으신 그에게 영광과 능력이 세세토록 있기를 원하노라 아멘"
         },
         {
           "number": 7,
-          "text": "미혹하는 자가 세상에 많이 나왔나니 이는 예수 그리스도께서 육체로 오심을 부인하는 자라 이런 자가 미혹하는 자요 적그리스도니"
+          "text": "볼지어다 그가 구름을 타고 오시리라 각 사람의 눈이 그를 보겠고 그를 찌른 자들도 볼 것이요 땅에 있는 모든 족속이 그로 말미암아 애곡하리니 그러하리라 아멘"
         },
         {
           "number": 8,
-          "text": "너희는 스스로 삼가 우리가 일한 것을 잃지 말고 오직 온전한 상을 받으라"
+          "text": "주 하나님이 이르시되 나는 알파와 오메가라 이제도 있고 전에도 있었고 장차 올 자요 전능한 자라 하시더라"
         },
         {
           "number": 9,
-          "text": "지나쳐 그리스도의 교훈 안에 거하지 아니하는 자는 다 하나님을 모시지 못하되 교훈 안에 거하는 그 사람은 아버지와 아들을 모시느니라"
+          "text": "<그리스도의 명령> 나 요한은 너희 형제요 예수의 환난과 나라와 참음에 동참하는 자라 하나님의 말씀과 예수를 증언하였음으로 말미암아 밧모라 하는 섬에 있었더니"
         },
         {
           "number": 10,
-          "text": "누구든지 이 교훈을 가지지 않고 너희에게 나아가거든 그를 집에 들이지도 말고 인사도 하지 말라"
+          "text": "주의 날에 내가 성령에 감동되어 내 뒤에서 나는 나팔 소리 같은 큰 음성을 들으니"
         },
         {
           "number": 11,
-          "text": "그에게 인사하는 자는 그 악한 일에 참여하는 자임이라"
+          "text": "이르되 네가 보는 것을 두루마리에 써서 에베소, 서머나, 버가모, 두아디라, 사데, 빌라델비아, 라오디게아 등 일곱 교회에 보내라 하시기로"
         },
         {
           "number": 12,
-          "text": "<끝 인사> 내가 너희에게 쓸 것이 많으나 종이와 먹으로 쓰기를 원하지 아니하고 오히려 너희에게 가서 대면하여 말하려 하니 이는 너희 기쁨을 충만하게 하려 함이라"
+          "text": "몸을 돌이켜 나에게 말한 음성을 알아 보려고 돌이킬 때에 일곱 금 촛대를 보았는데"
         },
         {
           "number": 13,
-          "text": "택하심을 받은 네 자매의 자녀들이 네게 문안하느니라"
-        }
-      ],
-      "niv_verses": [
-        {
-          "number": 1,
-          "text": "The elder, To the chosen lady and her children, whom I love in the truth--and not I only, but also all who know the truth--"
-        },
-        {
-          "number": 2,
-          "text": "because of the truth, which lives in us and will be with us forever:"
-        },
-        {
-          "number": 3,
-          "text": "Grace, mercy and peace from God the Father and from Jesus Christ, the Father's Son, will be with us in truth and love."
-        },
-        {
-          "number": 4,
-          "text": "It has given me great joy to find some of your children walking in the truth, just as the Father commanded us."
-        },
-        {
-          "number": 5,
-          "text": "And now, dear lady, I am not writing you a new command but one we have had from the beginning. I ask that we love one another."
-        },
-        {
-          "number": 6,
-          "text": "And this is love: that we walk in obedience to his commands. As you have heard from the beginning, his command is that you walk in love."
-        },
-        {
-          "number": 7,
-          "text": "Many deceivers, who do not acknowledge Jesus Christ as coming in the flesh, have gone out into the world. Any such person is the deceiver and the antichrist."
-        },
-        {
-          "number": 8,
-          "text": "Watch out that you do not lose what you have worked for, but that you may be rewarded fully."
-        },
-        {
-          "number": 9,
-          "text": "Anyone who runs ahead and does not continue in the teaching of Christ does not have God; whoever continues in the teaching has both the Father and the Son."
-        },
-        {
-          "number": 10,
-          "text": "If anyone comes to you and does not bring this teaching, do not take him into your house or welcome him."
-        },
-        {
-          "number": 11,
-          "text": "Anyone who welcomes him shares in his wicked work."
-        },
-        {
-          "number": 12,
-          "text": "I have much to write to you, but I do not want to use paper and ink. Instead, I hope to visit you and talk with you face to face, so that our joy may be complete."
-        }
-      ]
-    },
-    {
-      "book": "3jo",
-      "book_name": "요한삼서",
-      "english_book_name": "3 John",
-      "chapter_number": 1,
-      "korean_verses": [
-        {
-          "number": 1,
-          "text": "<인사> 장로인 나는 사랑하는 가이오 곧 내가 참으로 사랑하는 자에게 편지하노라"
-        },
-        {
-          "number": 2,
-          "text": "사랑하는 자여 네 영혼이 잘됨 같이 네가 범사에 잘되고 강건하기를 내가 간구하노라"
-        },
-        {
-          "number": 3,
-          "text": "형제들이 와서 네게 있는 진리를 증언하되 네가 진리 안에서 행한다 하니 내가 심히 기뻐하노라"
-        },
-        {
-          "number": 4,
-          "text": "내가 내 자녀들이 진리 안에서 행한다 함을 듣는 것보다 더 기쁜 일이 없도다"
-        },
-        {
-          "number": 5,
-          "text": "<영접함과 내쫓음> 사랑하는 자여 네가 무엇이든지 형제 곧 나그네 된 자들에게 행하는 것은 신실한 일이니"
-        },
-        {
-          "number": 6,
-          "text": "그들이 교회 앞에서 너의 사랑을 증언하였느니라 네가 하나님께 합당하게 그들을 전송하면 좋으리로다"
-        },
-        {
-          "number": 7,
-          "text": "이는 그들이 주의 이름을 위하여 나가서 이방인에게 아무 것도 받지 아니함이라"
-        },
-        {
-          "number": 8,
-          "text": "그러므로 우리가 이같은 자들을 영접하는 것이 마땅하니 이는 우리로 진리를 위하여 함께 일하는 자가 되게 하려 함이라"
-        },
-        {
-          "number": 9,
-          "text": "내가 두어 자를 교회에 썼으나 그들 중에 으뜸되기를 좋아하는 디오드레베가 우리를 맞아들이지 아니하니"
-        },
-        {
-          "number": 10,
-          "text": "그러므로 내가 가면 그 행한 일을 잊지 아니하리라 그가 악한 말로 우리를 비방하고도 오히려 부족하여 형제들을 맞아들이지도 아니하고 맞아들이고자 하는 자를 금하여 교회에서 내쫓는도다"
-        },
-        {
-          "number": 11,
-          "text": "사랑하는 자여 악한 것을 본받지 말고 선한 것을 본받으라 선을 행하는 자는 하나님께 속하고 악을 행하는 자는 하나님을 뵈옵지 못하였느니라"
-        },
-        {
-          "number": 12,
-          "text": "데메드리오는 뭇 사람에게도, 진리에게서도 증거를 받았으매 우리도 증언하노니 너는 우리의 증언이 참된 줄을 아느니라"
-        },
-        {
-          "number": 13,
-          "text": "<끝 인사> 내가 네게 쓸 것이 많으나 먹과 붓으로 쓰기를 원하지 아니하고"
+          "text": "촛대 사이에 인자 같은 이가 발에 끌리는 옷을 입고 가슴에 금띠를 띠고"
         },
         {
           "number": 14,
-          "text": "속히 보기를 바라노니 또한 우리가 대면하여 말하리라"
+          "text": "그의 머리와 털의 희기가 흰 양털 같고 눈 같으며 그의 눈은 불꽃 같고"
         },
         {
           "number": 15,
-          "text": "평강이 네게 있을지어다 여러 친구가 네게 문안하느니라 너는 친구들의 이름을 들어 문안하라"
-        }
-      ],
-      "niv_verses": [
-        {
-          "number": 1,
-          "text": "The elder, To my dear friend Gaius, whom I love in the truth."
-        },
-        {
-          "number": 2,
-          "text": "Dear friend, I pray that you may enjoy good health and that all may go well with you, even as your soul is getting along well."
-        },
-        {
-          "number": 3,
-          "text": "It gave me great joy to have some brothers come and tell about your faithfulness to the truth and how you continue to walk in the truth."
-        },
-        {
-          "number": 4,
-          "text": "I have no greater joy than to hear that my children are walking in the truth."
-        },
-        {
-          "number": 5,
-          "text": "Dear friend, you are faithful in what you are doing for the brothers, even though they are strangers to you."
-        },
-        {
-          "number": 6,
-          "text": "They have told the church about your love. You will do well to send them on their way in a manner worthy of God."
-        },
-        {
-          "number": 7,
-          "text": "It was for the sake of the Name that they went out, receiving no help from the pagans."
-        },
-        {
-          "number": 8,
-          "text": "We ought therefore to show hospitality to such men so that we may work together for the truth."
-        },
-        {
-          "number": 9,
-          "text": "I wrote to the church, but Diotrephes, who loves to be first, will have nothing to do with us."
-        },
-        {
-          "number": 10,
-          "text": "So if I come, I will call attention to what he is doing, gossiping maliciously about us. Not satisfied with that, he refuses to welcome the brothers. He also stops those who want to do so and puts them out of the church."
-        },
-        {
-          "number": 11,
-          "text": "Dear friend, do not imitate what is evil but what is good. Anyone who does what is good is from God. Anyone who does what is evil has not seen God."
-        },
-        {
-          "number": 12,
-          "text": "Demetrius is well spoken of by everyone--and even by the truth itself. We also speak well of him, and you know that our testimony is true."
-        },
-        {
-          "number": 13,
-          "text": "I have much to write you, but I do not want to do so with pen and ink."
-        }
-      ]
-    },
-    {
-      "book": "jud",
-      "book_name": "유다서",
-      "english_book_name": "Jude",
-      "chapter_number": 1,
-      "korean_verses": [
-        {
-          "number": 1,
-          "text": "<인사> 예수 그리스도의 종이요 야고보의 형제인 유다는 부르심을 받은 자 곧 하나님 아버지 안에서 사랑을 얻고 예수 그리스도를 위하여 지키심을 받은 자들에게 편지하노라"
-        },
-        {
-          "number": 2,
-          "text": "긍휼과 평강과 사랑이 너희에게 더욱 많을지어다"
-        },
-        {
-          "number": 3,
-          "text": "<거짓 교사들에게 내릴 심판(벧후 2:1-17)> 사랑하는 자들아 우리가 일반으로 받은 구원에 관하여 내가 너희에게 편지하려는 생각이 간절하던 차에 성도에게 단번에 주신 믿음의 도를 위하여 힘써 싸우라는 편지로 너희를 권하여야 할 필요를 느꼈노니"
-        },
-        {
-          "number": 4,
-          "text": "이는 가만히 들어온 사람 몇이 있음이라 그들은 옛적부터 이 판결을 받기로 미리 기록된 자니 경건하지 아니하여 우리 하나님의 은혜를 도리어 방탕한 것으로 바꾸고 홀로 하나이신 주재 곧 우리 주 예수 그리스도를 부인하는 자니라"
-        },
-        {
-          "number": 5,
-          "text": "너희가 본래 모든 사실을 알고 있으나 내가 너희로 다시 생각나게 하고자 하노라 주께서 백성을 애굽에서 구원하여 내시고 후에 믿지 아니하는 자들을 멸하셨으며"
-        },
-        {
-          "number": 6,
-          "text": "또 자기 지위를 지키지 아니하고 자기 처소를 떠난 천사들을 큰 날의 심판까지 영원한 결박으로 흑암에 가두셨으며"
-        },
-        {
-          "number": 7,
-          "text": "소돔과 고모라와 그 이웃 도시들도 그들과 같은 행동으로 음란하며 다른 육체를 따라 가다가 영원한 불의 형벌을 받음으로 거울이 되었느니라"
-        },
-        {
-          "number": 8,
-          "text": "그러한데 꿈꾸는 이 사람들도 그와 같이 육체를 더럽히며 권위를 업신여기며 영광을 비방하는도다"
-        },
-        {
-          "number": 9,
-          "text": "천사장 미가엘이 모세의 시체에 관하여 마귀와 다투어 변론할 때에 감히 비방하는 판결을 내리지 못하고 다만 말하되 주께서 너를 꾸짖으시기를 원하노라 하였거늘"
-        },
-        {
-          "number": 10,
-          "text": "이 사람들은 무엇이든지 그 알지 못하는 것을 비방하는도다 또 그들은 이성 없는 짐승 같이 본능으로 아는 그것으로 멸망하느니라"
-        },
-        {
-          "number": 11,
-          "text": "화 있을진저 이 사람들이여, 가인의 길에 행하였으며 삯을 위하여 발람의 어그러진 길로 몰려 갔으며 고라의 패역을 따라 멸망을 받았도다"
-        },
-        {
-          "number": 12,
-          "text": "그들은 기탄 없이 너희와 함께 먹으니 너희의 애찬에 암초요 자기 몸만 기르는 목자요 바람에 불려가는 물 없는 구름이요 죽고 또 죽어 뿌리까지 뽑힌 열매 없는 가을 나무요"
-        },
-        {
-          "number": 13,
-          "text": "자기 수치의 거품을 뿜는 바다의 거친 물결이요 영원히 예비된 캄캄한 흑암으로 돌아갈 유리하는 별들이라"
-        },
-        {
-          "number": 14,
-          "text": "아담의 칠대 손 에녹이 이 사람들에 대하여도 예언하여 이르되 보라 주께서 그 수만의 거룩한 자와 함께 임하셨나니"
-        },
-        {
-          "number": 15,
-          "text": "이는 뭇 사람을 심판하사 모든 경건하지 않은 자가 경건하지 않게 행한 모든 경건하지 않은 일과 또 경건하지 않은 죄인들이 주를 거슬러 한 모든 완악한 말로 말미암아 그들을 정죄하려 하심이라 하였느니라"
+          "text": "그의 발은 풀무불에 단련한 빛난 주석 같고 그의 음성은 많은 물 소리와 같으며"
         },
         {
           "number": 16,
-          "text": "이 사람들은 원망하는 자며 불만을 토하는 자며 그 정욕대로 행하는 자라 그 입으로 자랑하는 말을 하며 이익을 위하여 아첨하느니라"
+          "text": "그의 오른손에 일곱 별이 있고 그의 입에서 좌우에 날선 검이 나오고 그 얼굴은 해가 힘있게 비치는 것 같더라"
         },
         {
           "number": 17,
-          "text": "<훈계와 권면> 사랑하는 자들아 너희는 우리 주 예수 그리스도의 사도들이 미리 한 말을 기억하라"
+          "text": "내가 볼 때에 그의 발 앞에 엎드러져 죽은 자 같이 되매 그가 오른손을 내게 얹고 이르시되 두려워하지 말라 나는 처음이요 마지막이니"
         },
         {
           "number": 18,
-          "text": "그들이 너희에게 말하기를 마지막 때에 자기의 경건하지 않은 정욕대로 행하며 조롱하는 자들이 있으리라 하였나니"
+          "text": "곧 살아 있는 자라 내가 전에 죽었었노라 볼지어다 이제 세세토록 살아 있어 사망과 음부의 열쇠를 가졌노니"
         },
         {
           "number": 19,
-          "text": "이 사람들은 분열을 일으키는 자며 육에 속한 자며 성령이 없는 자니라"
+          "text": "그러므로 네가 본 것과 지금 있는 일과 장차 될 일을 기록하라"
         },
         {
           "number": 20,
-          "text": "사랑하는 자들아 너희는 너희의 지극히 거룩한 믿음 위에 자신을 세우며 성령으로 기도하며"
+          "text": "네가 본 것은 내 오른손의 일곱 별의 비밀과 또 일곱 금 촛대라 일곱 별은 일곱 교회의 사자요 일곱 촛대는 일곱 교회니라"
+        }
+      ],
+      "niv_verses": [
+        {
+          "number": 1,
+          "text": "The revelation of Jesus Christ, which God gave him to show his servants what must soon take place. He made it known by sending his angel to his servant John,"
+        },
+        {
+          "number": 2,
+          "text": "who testifies to everything he saw--that is, the word of God and the testimony of Jesus Christ."
+        },
+        {
+          "number": 3,
+          "text": "Blessed is the one who reads the words of this prophecy, and blessed are those who hear it and take to heart what is written in it, because the time is near."
+        },
+        {
+          "number": 4,
+          "text": "John, To the seven churches in the province of Asia: Grace and peace to you from him who is, and who was, and who is to come, and from the seven spirits before his throne,"
+        },
+        {
+          "number": 5,
+          "text": "and from Jesus Christ, who is the faithful witness, the firstborn from the dead, and the ruler of the kings of the earth. To him who loves us and has freed us from our sins by his blood,"
+        },
+        {
+          "number": 6,
+          "text": "and has made us to be a kingdom and priests to serve his God and Father--to him be glory and power for ever and ever! Amen."
+        },
+        {
+          "number": 7,
+          "text": "Look, he is coming with the clouds, and every eye will see him, even those who pierced him; and all the peoples of the earth will mourn because of him. So shall it be! Amen."
+        },
+        {
+          "number": 8,
+          "text": "\"I am the Alpha and the Omega,\" says the Lord God, \"who is, and who was, and who is to come, the Almighty.\""
+        },
+        {
+          "number": 9,
+          "text": "I, John, your brother and companion in the suffering and kingdom and patient endurance that are ours in Jesus, was on the island of Patmos because of the word of God and the testimony of Jesus."
+        },
+        {
+          "number": 10,
+          "text": "On the Lord's Day I was in the Spirit, and I heard behind me a loud voice like a trumpet,"
+        },
+        {
+          "number": 11,
+          "text": "which said: \"Write on a scroll what you see and send it to the seven churches: to Ephesus, Smyrna, Pergamum, Thyatira, Sardis, Philadelphia and Laodicea.\""
+        },
+        {
+          "number": 12,
+          "text": "I turned around to see the voice that was speaking to me. And when I turned I saw seven golden lampstands,"
+        },
+        {
+          "number": 13,
+          "text": "and among the lampstands was someone \"like a son of man,\" dressed in a robe reaching down to his feet and with a golden sash around his chest."
+        },
+        {
+          "number": 14,
+          "text": "His head and hair were white like wool, as white as snow, and his eyes were like blazing fire."
+        },
+        {
+          "number": 15,
+          "text": "His feet were like bronze glowing in a furnace, and his voice was like the sound of rushing waters."
+        },
+        {
+          "number": 16,
+          "text": "In his right hand he held seven stars, and out of his mouth came a sharp double-edged sword. His face was like the sun shining in all its brilliance."
+        },
+        {
+          "number": 17,
+          "text": "When I saw him, I fell at his feet as though dead. Then he placed his right hand on me and said: \"Do not be afraid. I am the First and the Last."
+        },
+        {
+          "number": 18,
+          "text": "I am the Living One; I was dead, and behold I am alive for ever and ever! And I hold the keys of death and Hades."
+        },
+        {
+          "number": 19,
+          "text": "\"Write, therefore, what you have seen, what is now and what will take place later."
+        },
+        {
+          "number": 20,
+          "text": "The mystery of the seven stars that you saw in my right hand and of the seven golden lampstands is this: The seven stars are the angels of the seven churches, and the seven lampstands are the seven churches."
+        }
+      ]
+    },
+    {
+      "book": "rev",
+      "book_name": "요한계시록",
+      "english_book_name": "Revelation",
+      "chapter_number": 2,
+      "korean_verses": [
+        {
+          "number": 1,
+          "text": "<에베소 교회에 보내는 말씀> 에베소 교회의 사자에게 편지하라 오른손에 있는 일곱 별을 붙잡고 일곱 금 촛대 사이를 거니시는 이가 이르시되"
+        },
+        {
+          "number": 2,
+          "text": "내가 네 행위와 수고와 네 인내를 알고 또 악한 자들을 용납하지 아니한 것과 자칭 사도라 하되 아닌 자들을 시험하여 그의 거짓된 것을 네가 드러낸 것과"
+        },
+        {
+          "number": 3,
+          "text": "또 네가 참고 내 이름을 위하여 견디고 게으르지 아니한 것을 아노라"
+        },
+        {
+          "number": 4,
+          "text": "그러나 너를 책망할 것이 있나니 너의 처음 사랑을 버렸느니라"
+        },
+        {
+          "number": 5,
+          "text": "그러므로 어디서 떨어졌는지를 생각하고 회개하여 처음 행위를 가지라 만일 그리하지 아니하고 회개하지 아니하면 내가 네게 가서 네 촛대를 그 자리에서 옮기리라"
+        },
+        {
+          "number": 6,
+          "text": "오직 네게 이것이 있으니 네가 니골라 당의 행위를 미워하는도다 나도 이것을 미워하노라"
+        },
+        {
+          "number": 7,
+          "text": "귀 있는 자는 성령이 교회들에게 하시는 말씀을 들을지어다 이기는 그에게는 내가 하나님의 낙원에 있는 생명나무의 열매를 주어 먹게 하리라"
+        },
+        {
+          "number": 8,
+          "text": "<서머나 교회에 보내는 말씀> 서머나 교회의 사자에게 편지하라 처음이며 마지막이요 죽었다가 살아나신 이가 이르시되"
+        },
+        {
+          "number": 9,
+          "text": "내가 네 환난과 궁핍을 알거니와 실상은 네가 부요한 자니라 자칭 유대인이라 하는 자들의 비방도 알거니와 실상은 유대인이 아니요 사탄의 회당이라"
+        },
+        {
+          "number": 10,
+          "text": "너는 장차 받을 고난을 두려워하지 말라 볼지어다 마귀가 장차 너희 가운데에서 몇 사람을 옥에 던져 시험을 받게 하리니 너희가 십 일 동안 환난을 받으리라 네가 죽도록 충성하라 그리하면 내가 생명의 관을 네게 주리라"
+        },
+        {
+          "number": 11,
+          "text": "귀 있는 자는 성령이 교회들에게 하시는 말씀을 들을지어다 이기는 자는 둘째 사망의 해를 받지 아니하리라"
+        },
+        {
+          "number": 12,
+          "text": "<버가모 교회에 보내는 말씀> 버가모 교회의 사자에게 편지하라 좌우에 날선 검을 가지신 이가 이르시되"
+        },
+        {
+          "number": 13,
+          "text": "네가 어디에 사는지를 내가 아노니 거기는 사탄의 권좌가 있는 데라 네가 내 이름을 굳게 잡아서 내 충성된 증인 안디바가 너희 가운데 곧 사탄이 사는 곳에서 죽임을 당할 때에도 나를 믿는 믿음을 저버리지 아니하였도다"
+        },
+        {
+          "number": 14,
+          "text": "그러나 네게 두어 가지 책망할 것이 있나니 거기 네게 발람의 교훈을 지키는 자들이 있도다 발람이 발락을 가르쳐 이스라엘 자손 앞에 걸림돌을 놓아 우상의 제물을 먹게 하였고 또 행음하게 하였느니라"
+        },
+        {
+          "number": 15,
+          "text": "이와 같이 네게도 니골라 당의 교훈을 지키는 자들이 있도다"
+        },
+        {
+          "number": 16,
+          "text": "그러므로 회개하라 그리하지 아니하면 내가 네게 속히 가서 내 입의 검으로 그들과 싸우리라"
+        },
+        {
+          "number": 17,
+          "text": "귀 있는 자는 성령이 교회들에게 하시는 말씀을 들을지어다 이기는 그에게는 내가 감추었던 만나를 주고 또 흰 돌을 줄 터인데 그 돌 위에 새 이름을 기록한 것이 있나니 받는 자 밖에는 그 이름을 알 사람이 없느니라"
+        },
+        {
+          "number": 18,
+          "text": "<두아디라 교회에 보내는 말씀> 두아디라 교회의 사자에게 편지하라 그 눈이 불꽃 같고 그 발이 빛난 주석과 같은 하나님의 아들이 이르시되"
+        },
+        {
+          "number": 19,
+          "text": "내가 네 사업과 사랑과 믿음과 섬김과 인내를 아노니 네 나중 행위가 처음 것보다 많도다"
+        },
+        {
+          "number": 20,
+          "text": "그러나 네게 책망할 일이 있노라 자칭 선지자라 하는 여자 이세벨을 네가 용납함이니 그가 내 종들을 가르쳐 꾀어 행음하게 하고 우상의 제물을 먹게 하는도다"
         },
         {
           "number": 21,
-          "text": "하나님의 사랑 안에서 자신을 지키며 영생에 이르도록 우리 주 예수 그리스도의 긍휼을 기다리라"
+          "text": "또 내가 그에게 회개할 기회를 주었으되 자기의 음행을 회개하고자 하지 아니하는도다"
         },
         {
           "number": 22,
-          "text": "어떤 의심하는 자들을 긍휼히 여기라"
+          "text": "볼지어다 내가 그를 침상에 던질 터이요 또 그와 더불어 간음하는 자들도 만일 그의 행위를 회개하지 아니하면 큰 환난 가운데에 던지고"
         },
         {
           "number": 23,
-          "text": "또 어떤 자를 불에서 끌어내어 구원하라 또 어떤 자를 그 육체로 더럽힌 옷까지도 미워하되 두려움으로 긍휼히 여기라"
+          "text": "또 내가 사망으로 그의 자녀를 죽이리니 모든 교회가 나는 사람의 뜻과 마음을 살피는 자인 줄 알지라 내가 너희 각 사람의 행위대로 갚아 주리라"
         },
         {
           "number": 24,
-          "text": "<축복> 능히 너희를 보호하사 거침이 없게 하시고 너희로 그 영광 앞에 흠이 없이 기쁨으로 서게 하실 이"
+          "text": "두아디라에 남아 있어 이 교훈을 받지 아니하고 소위 사탄의 깊은 것을 알지 못하는 너희에게 말하노니 다른 짐으로 너희에게 지울 것은 없노라"
         },
         {
           "number": 25,
-          "text": "곧 우리 구주 홀로 하나이신 하나님께 우리 주 예수 그리스도로 말미암아 영광과 위엄과 권력과 권세가 영원 전부터 이제와 영원토록 있을지어다 아멘"
+          "text": "다만 너희에게 있는 것을 내가 올 때까지 굳게 잡으라"
+        },
+        {
+          "number": 26,
+          "text": "이기는 자와 끝까지 내 일을 지키는 그에게 만국을 다스리는 권세를 주리니"
+        },
+        {
+          "number": 27,
+          "text": "그가 철장을 가지고 그들을 다스려 질그릇 깨뜨리는 것과 같이 하리라 나도 내 아버지께 받은 것이 그러하니라"
+        },
+        {
+          "number": 28,
+          "text": "내가 또 그에게 새벽 별을 주리라"
+        },
+        {
+          "number": 29,
+          "text": "귀 있는 자는 성령이 교회들에게 하시는 말씀을 들을지어다"
         }
       ],
       "niv_verses": [
         {
           "number": 1,
-          "text": "Jude, a servant of Jesus Christ and a brother of James, To those who have been called, who are loved by God the Father and kept by Jesus Christ:"
+          "text": "\"To the angel of the church in Ephesus write: These are the words of him who holds the seven stars in his right hand and walks among the seven golden lampstands:"
         },
         {
           "number": 2,
-          "text": "Mercy, peace and love be yours in abundance."
+          "text": "I know your deeds, your hard work and your perseverance. I know that you cannot tolerate wicked men, that you have tested those who claim to be apostles but are not, and have found them false."
         },
         {
           "number": 3,
-          "text": "Dear friends, although I was very eager to write to you about the salvation we share, I felt I had to write and urge you to contend for the faith that was once for all entrusted to the saints."
+          "text": "You have persevered and have endured hardships for my name, and have not grown weary."
         },
         {
           "number": 4,
-          "text": "For certain men whose condemnation was written about long ago have secretly slipped in among you. They are godless men, who change the grace of our God into a license for immorality and deny Jesus Christ our only Sovereign and Lord."
+          "text": "Yet I hold this against you: You have forsaken your first love."
         },
         {
           "number": 5,
-          "text": "Though you already know all this, I want to remind you that the Lord delivered his people out of Egypt, but later destroyed those who did not believe."
+          "text": "Remember the height from which you have fallen! Repent and do the things you did at first. If you do not repent, I will come to you and remove your lampstand from its place."
         },
         {
           "number": 6,
-          "text": "And the angels who did not keep their positions of authority but abandoned their own home--these he has kept in darkness, bound with everlasting chains for judgment on the great Day."
+          "text": "But you have this in your favor: You hate the practices of the Nicolaitans, which I also hate."
         },
         {
           "number": 7,
-          "text": "In a similar way, Sodom and Gomorrah and the surrounding towns gave themselves up to sexual immorality and perversion. They serve as an example of those who suffer the punishment of eternal fire."
+          "text": "He who has an ear, let him hear what the Spirit says to the churches. To him who overcomes, I will give the right to eat from the tree of life, which is in the paradise of God."
         },
         {
           "number": 8,
-          "text": "In the very same way, these dreamers pollute their own bodies, reject authority and slander celestial beings."
+          "text": "\"To the angel of the church in Smyrna write: These are the words of him who is the First and the Last, who died and came to life again."
         },
         {
           "number": 9,
-          "text": "But even the archangel Michael, when he was disputing with the devil about the body of Moses, did not dare to bring a slanderous accusation against him, but said, \"The Lord rebuke you!\""
+          "text": "I know your afflictions and your poverty--yet you are rich! I know the slander of those who say they are Jews and are not, but are a synagogue of Satan."
         },
         {
           "number": 10,
-          "text": "Yet these men speak abusively against whatever they do not understand; and what things they do understand by instinct, like unreasoning animals--these are the very things that destroy them."
+          "text": "Do not be afraid of what you are about to suffer. I tell you, the devil will put some of you in prison to test you, and you will suffer persecution for ten days. Be faithful, even to the point of death, and I will give you the crown of life."
         },
         {
           "number": 11,
-          "text": "Woe to them! They have taken the way of Cain; they have rushed for profit into Balaam's error; they have been destroyed in Korah's rebellion."
+          "text": "He who has an ear, let him hear what the Spirit says to the churches. He who overcomes will not be hurt at all by the second death."
         },
         {
           "number": 12,
-          "text": "These men are blemishes at your love feasts, eating with you without the slightest qualm--shepherds who feed only themselves. They are clouds without rain, blown along by the wind; autumn trees, without fruit and uprooted--twice dead."
+          "text": "\"To the angel of the church in Pergamum write: These are the words of him who has the sharp, double-edged sword."
         },
         {
           "number": 13,
-          "text": "They are wild waves of the sea, foaming up their shame; wandering stars, for whom blackest darkness has been reserved forever."
+          "text": "I know where you live--where Satan has his throne. Yet you remain true to my name. You did not renounce your faith in me, even in the days of Antipas, my faithful witness, who was put to death in your city--where Satan lives."
         },
         {
           "number": 14,
-          "text": "Enoch, the seventh from Adam, prophesied about these men: \"See, the Lord is coming with thousands upon thousands of his holy ones"
+          "text": "Nevertheless, I have a few things against you: You have people there who hold to the teaching of Balaam, who taught Balak to entice the Israelites to sin by eating food sacrificed to idols and by committing sexual immorality."
         },
         {
           "number": 15,
-          "text": "to judge everyone, and to convict all the ungodly of all the ungodly acts they have done in the ungodly way, and of all the harsh words ungodly sinners have spoken against him.\""
+          "text": "Likewise you also have those who hold to the teaching of the Nicolaitans."
         },
         {
           "number": 16,
-          "text": "These men are grumblers and faultfinders; they follow their own evil desires; they boast about themselves and flatter others for their own advantage."
+          "text": "Repent therefore! Otherwise, I will soon come to you and will fight against them with the sword of my mouth."
         },
         {
           "number": 17,
-          "text": "But, dear friends, remember what the apostles of our Lord Jesus Christ foretold."
+          "text": "He who has an ear, let him hear what the Spirit says to the churches. To him who overcomes, I will give some of the hidden manna. I will also give him a white stone with a new name written on it, known only to him who receives it."
         },
         {
           "number": 18,
-          "text": "They said to you, \"In the last times there will be scoffers who will follow their own ungodly desires.\""
+          "text": "\"To the angel of the church in Thyatira write: These are the words of the Son of God, whose eyes are like blazing fire and whose feet are like burnished bronze."
         },
         {
           "number": 19,
-          "text": "These are the men who divide you, who follow mere natural instincts and do not have the Spirit."
+          "text": "I know your deeds, your love and faith, your service and perseverance, and that you are now doing more than you did at first."
         },
         {
           "number": 20,
-          "text": "But you, dear friends, build yourselves up in your most holy faith and pray in the Holy Spirit."
+          "text": "Nevertheless, I have this against you: You tolerate that woman Jezebel, who calls herself a prophetess. By her teaching she misleads my servants into sexual immorality and the eating of food sacrificed to idols."
         },
         {
           "number": 21,
-          "text": "Keep yourselves in God's love as you wait for the mercy of our Lord Jesus Christ to bring you to eternal life."
+          "text": "I have given her time to repent of her immorality, but she is unwilling."
         },
         {
           "number": 22,
-          "text": "Be merciful to those who doubt;"
+          "text": "So I will cast her on a bed of suffering, and I will make those who commit adultery with her suffer intensely, unless they repent of her ways."
         },
         {
           "number": 23,
-          "text": "snatch others from the fire and save them; to others show mercy, mixed with fear--hating even the clothing stained by corrupted flesh."
+          "text": "I will strike her children dead. Then all the churches will know that I am he who searches hearts and minds, and I will repay each of you according to your deeds."
         },
         {
           "number": 24,
-          "text": "To him who is able to keep you from falling and to present you before his glorious presence without fault and with great joy--"
+          "text": "Now I say to the rest of you in Thyatira, to you who do not hold to her teaching and have not learned Satan's so-called deep secrets (I will not impose any other burden on you):"
+        },
+        {
+          "number": 25,
+          "text": "Only hold on to what you have until I come."
+        },
+        {
+          "number": 26,
+          "text": "To him who overcomes and does my will to the end, I will give authority over the nations--"
+        },
+        {
+          "number": 27,
+          "text": "'He will rule them with an iron scepter; he will dash them to pieces like pottery'--just as I have received authority from my Father."
+        },
+        {
+          "number": 28,
+          "text": "I will also give him the morning star."
+        },
+        {
+          "number": 29,
+          "text": "He who has an ear, let him hear what the Spirit says to the churches."
+        }
+      ]
+    },
+    {
+      "book": "rev",
+      "book_name": "요한계시록",
+      "english_book_name": "Revelation",
+      "chapter_number": 3,
+      "korean_verses": [
+        {
+          "number": 1,
+          "text": "<사데 교회에 보내는 말씀> 사데 교회의 사자에게 편지하라 하나님의 일곱 영과 일곱 별을 가지신 이가 이르시되 내가 네 행위를 아노니 네가 살았다 하는 이름은 가졌으나 죽은 자로다"
+        },
+        {
+          "number": 2,
+          "text": "너는 일깨어 그 남은 바 죽게 된 것을 굳건하게 하라 내 하나님 앞에 네 행위의 온전한 것을 찾지 못하였노니"
+        },
+        {
+          "number": 3,
+          "text": "그러므로 네가 어떻게 받았으며 어떻게 들었는지 생각하고 지켜 회개하라 만일 일깨지 아니하면 내가 도둑 같이 이르리니 어느 때에 네게 이를는지 네가 알지 못하리라"
+        },
+        {
+          "number": 4,
+          "text": "그러나 사데에 그 옷을 더럽히지 아니한 자 몇 명이 네게 있어 흰 옷을 입고 나와 함께 다니리니 그들은 합당한 자인 연고라"
+        },
+        {
+          "number": 5,
+          "text": "이기는 자는 이와 같이 흰 옷을 입을 것이요 내가 그 이름을 생명책에서 결코 지우지 아니하고 그 이름을 내 아버지 앞과 그의 천사들 앞에서 시인하리라"
+        },
+        {
+          "number": 6,
+          "text": "귀 있는 자는 성령이 교회들에게 하시는 말씀을 들을지어다"
+        },
+        {
+          "number": 7,
+          "text": "<빌라델비아 교회에 보내는 말씀> 빌라델비아 교회의 사자에게 편지하라 거룩하고 진실하사 다윗의 열쇠를 가지신 이 곧 열면 닫을 사람이 없고 닫으면 열 사람이 없는 그가 이르시되"
+        },
+        {
+          "number": 8,
+          "text": "볼지어다 내가 네 앞에 열린 문을 두었으되 능히 닫을 사람이 없으리라 내가 네 행위를 아노니 네가 작은 능력을 가지고서도 내 말을 지키며 내 이름을 배반하지 아니하였도다"
+        },
+        {
+          "number": 9,
+          "text": "보라 사탄의 회당 곧 자칭 유대인이라 하나 그렇지 아니하고 거짓말 하는 자들 중에서 몇을 네게 주어 그들로 와서 네 발 앞에 절하게 하고 내가 너를 사랑하는 줄을 알게 하리라"
+        },
+        {
+          "number": 10,
+          "text": "네가 나의 인내의 말씀을 지켰은즉 내가 또한 너를 지켜 시험의 때를 면하게 하리니 이는 장차 온 세상에 임하여 땅에 거하는 자들을 시험할 때라"
+        },
+        {
+          "number": 11,
+          "text": "내가 속히 오리니 네가 가진 것을 굳게 잡아 아무도 네 면류관을 빼앗지 못하게 하라"
+        },
+        {
+          "number": 12,
+          "text": "이기는 자는 내 하나님 성전에 기둥이 되게 하리니 그가 결코 다시 나가지 아니하리라 내가 하나님의 이름과 하나님의 성 곧 하늘에서 내 하나님께로부터 내려오는 새 예루살렘의 이름과 나의 새 이름을 그이 위에 기록하리라"
+        },
+        {
+          "number": 13,
+          "text": "귀 있는 자는 성령이 교회들에게 하시는 말씀을 들을지어다"
+        },
+        {
+          "number": 14,
+          "text": "<라오디게아 교회에 보내는 말씀> 라오디게아 교회의 사자에게 편지하라 아멘이시요 충성되고 참된 증인이시요 하나님의 창조의 근본이신 이가 이르시되"
+        },
+        {
+          "number": 15,
+          "text": "내가 네 행위를 아노니 네가 차지도 아니하고 뜨겁지도 아니하도다 네가 차든지 뜨겁든지 하기를 원하노라"
+        },
+        {
+          "number": 16,
+          "text": "네가 이같이 미지근하여 뜨겁지도 아니하고 차지도 아니하니 내 입에서 너를 토하여 버리리라"
+        },
+        {
+          "number": 17,
+          "text": "네가 말하기를 나는 부자라 부요하여 부족한 것이 없다 하나 네 곤고한 것과 가련한 것과 가난한 것과 눈 먼 것과 벌거벗은 것을 알지 못하는도다"
+        },
+        {
+          "number": 18,
+          "text": "내가 너를 권하노니 내게서 불로 연단한 금을 사서 부요하게 하고 흰 옷을 사서 입어 벌거벗은 수치를 보이지 않게 하고 안약을 사서 눈에 발라 보게 하라"
+        },
+        {
+          "number": 19,
+          "text": "무릇 내가 사랑하는 자를 책망하여 징계하노니 그러므로 네가 열심을 내라 회개하라"
+        },
+        {
+          "number": 20,
+          "text": "볼지어다 내가 문 밖에 서서 두드리노니 누구든지 내 음성을 듣고 문을 열면 내가 그에게로 들어가 그와 더불어 먹고 그는 나와 더불어 먹으리라"
+        },
+        {
+          "number": 21,
+          "text": "이기는 그에게는 내가 내 보좌에 함께 앉게 하여 주기를 내가 이기고 아버지 보좌에 함께 앉은 것과 같이 하리라"
+        },
+        {
+          "number": 22,
+          "text": "귀 있는 자는 성령이 교회들에게 하시는 말씀을 들을지어다"
+        }
+      ],
+      "niv_verses": [
+        {
+          "number": 1,
+          "text": "\"To the angel of the church in Sardis write: These are the words of him who holds the seven spirits of God and the seven stars. I know your deeds; you have a reputation of being alive, but you are dead."
+        },
+        {
+          "number": 2,
+          "text": "Wake up! Strengthen what remains and is about to die, for I have not found your deeds complete in the sight of my God."
+        },
+        {
+          "number": 3,
+          "text": "Remember, therefore, what you have received and heard; obey it, and repent. But if you do not wake up, I will come like a thief, and you will not know at what time I will come to you."
+        },
+        {
+          "number": 4,
+          "text": "Yet you have a few people in Sardis who have not soiled their clothes. They will walk with me, dressed in white, for they are worthy."
+        },
+        {
+          "number": 5,
+          "text": "He who overcomes will, like them, be dressed in white. I will never blot out his name from the book of life, but will acknowledge his name before my Father and his angels."
+        },
+        {
+          "number": 6,
+          "text": "He who has an ear, let him hear what the Spirit says to the churches."
+        },
+        {
+          "number": 7,
+          "text": "\"To the angel of the church in Philadelphia write: These are the words of him who is holy and true, who holds the key of David. What he opens no one can shut, and what he shuts no one can open."
+        },
+        {
+          "number": 8,
+          "text": "I know your deeds. See, I have placed before you an open door that no one can shut. I know that you have little strength, yet you have kept my word and have not denied my name."
+        },
+        {
+          "number": 9,
+          "text": "I will make those who are of the synagogue of Satan, who claim to be Jews though they are not, but are liars--I will make them come and fall down at your feet and acknowledge that I have loved you."
+        },
+        {
+          "number": 10,
+          "text": "Since you have kept my command to endure patiently, I will also keep you from the hour of trial that is going to come upon the whole world to test those who live on the earth."
+        },
+        {
+          "number": 11,
+          "text": "I am coming soon. Hold on to what you have, so that no one will take your crown."
+        },
+        {
+          "number": 12,
+          "text": "Him who overcomes I will make a pillar in the temple of my God. Never again will he leave it. I will write on him the name of my God and the name of the city of my God, the new Jerusalem, which is coming down out of heaven from my God; and I will also write on him my new name."
+        },
+        {
+          "number": 13,
+          "text": "He who has an ear, let him hear what the Spirit says to the churches."
+        },
+        {
+          "number": 14,
+          "text": "\"To the angel of the church in Laodicea write: These are the words of the Amen, the faithful and true witness, the ruler of God's creation."
+        },
+        {
+          "number": 15,
+          "text": "I know your deeds, that you are neither cold nor hot. I wish you were either one or the other!"
+        },
+        {
+          "number": 16,
+          "text": "So, because you are lukewarm--neither hot nor cold--I am about to spit you out of my mouth."
+        },
+        {
+          "number": 17,
+          "text": "You say, 'I am rich; I have acquired wealth and do not need a thing.' But you do not realize that you are wretched, pitiful, poor, blind and naked."
+        },
+        {
+          "number": 18,
+          "text": "I counsel you to buy from me gold refined in the fire, so you can become rich; and white clothes to wear, so you can cover your shameful nakedness; and salve to put on your eyes, so you can see."
+        },
+        {
+          "number": 19,
+          "text": "Those whom I love I rebuke and discipline. So be earnest, and repent."
+        },
+        {
+          "number": 20,
+          "text": "Here I am! I stand at the door and knock. If anyone hears my voice and opens the door, I will come in and eat with him, and he with me."
+        },
+        {
+          "number": 21,
+          "text": "To him who overcomes, I will give the right to sit with me on my throne, just as I overcame and sat down with my Father on his throne."
+        },
+        {
+          "number": 22,
+          "text": "He who has an ear, let him hear what the Spirit says to the churches.\""
         }
       ]
     }
